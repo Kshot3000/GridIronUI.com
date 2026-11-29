@@ -985,9 +985,9 @@ ok(band.indexOf("runs through today, Sunday, Nov 8") === -1 &&
    framing is banned below. */
 ok(nflTickers.indexOf("KXNFLGAME-26NOV09BUFMIN") === -1,
    "kalshi-nfl.json settles Monday night's Week 10 closer (Buffalo at Minnesota gone) — Buffalo won 23-6 (Final)");
-ok(band.indexOf("Pittsburgh routed Denver 27–5 on Black Friday at Acrisure Stadium") >= 0 &&
-   band.indexOf("two defensive touchdowns before halftime buried the Broncos in the rain, ending Denver's six-game winning streak in the week Aaron Rodgers was benched and released") >= 0,
-   "spotlight headlines the Steelers' Black Friday rout: Pittsburgh routed Denver 27-5 at Acrisure Stadium, two defensive touchdowns before halftime burying the Broncos in the rain and ending Denver's six-game winning streak in the week Aaron Rodgers was benched and released (this pin held the Nov 27 Eagles headline — Philadelphia stunned Dallas 39-38 at AT&T Stadium, erasing a 21-point third-quarter deficit for the largest Thanksgiving comeback in NFL history and winning on Elliott's 59-yard field goal with two seconds left — which rolled to the Steelers rout on Nov 28 when Black Friday settled; the Eagles result stays pinned as a body result in the Nov 27 block below. This pin earlier held the Nov 25 Miami headline — Miami (OH) stunned Western Michigan 28-24 on Tuesday night in Kalamazoo, freshman Bellisari accounting for four touchdowns in just his second start and Knighten's end-zone interception with 26 seconds left keeping the RedHawks' MAC title-game hopes alive — which rolled to the Eagles comeback on Nov 27 when Thanksgiving settled; the Miami result stays pinned as a body result in the Nov 25 block below. This pin earlier held the Nov 24 Washington headline — Miami (OH) stunned Western Michigan 28-24 in Kalamazoo, freshman Bellisari accounting for four touchdowns in just his second start and Knighten's end-zone interception with 26 seconds left keeping the RedHawks' MAC title-game hopes alive (this pin held the Nov 24 Washington headline — Washington stunned Cincinnati 22-20 on Monday night in Landover, Daniels driving 64 yards in the final 39 seconds for Stevens' fifth field goal as time expired, snapping the Bengals' five-game winning streak and closing Week 12 — which rolled to the Miami upset on Nov 25 when Tuesday's MACtion settled; the Washington result stays pinned as a body result in the Nov 24 block below. This pin earlier held the Nov 23 San Francisco headline — San Francisco dismantled Minnesota 35-10 in Mexico City, Purdy's three TD passes hanging 35 points on the league's stingiest defense with the 49ers alone atop the NFC at 9-1 — which rolled to the Washington walk-off on Nov 24 when the band rolled to its Nov 24-Nov 30 window; the 49ers result stays pinned as a body result in the Nov 23 block below. This pin earlier held the Nov 22 Michigan headline — Michigan toppled unbeaten No. 4 UCLA 18-16 in triple overtime at the Big House, Underwood's two-point conversion pass to Hoffman winning it after the Bruins tied the game with 10 seconds left in regulation — which rolled to the 49ers rout on Nov 23; the Michigan result stays pinned as a body result in the Nov 22 block below, and the Nov 16 Burrow headline it replaced stays pinned there)");
+ok(band.indexOf("Ohio State routed Michigan 45–0 in The Game") >= 0 &&
+   band.indexOf("the largest margin in the rivalry's history and the Buckeyes' first shutout of the Wolverines since 1962, on a rivalry Saturday that also saw Auburn stun Alabama in the Iron Bowl and Washington topple Oregon in double overtime") >= 0,
+   "spotlight headlines the Buckeyes' rout in The Game: Ohio State routed Michigan 45-0 at Ohio Stadium, the largest margin in the rivalry's history and the Buckeyes' first shutout of the Wolverines since 1962, on a rivalry Saturday that also saw Auburn stun Alabama in the Iron Bowl and Washington topple Oregon in double overtime (this pin held the Nov 28 Steelers headline \u2014 Pittsburgh routed Denver 27-5 on Black Friday at Acrisure Stadium, two defensive touchdowns before halftime burying the Broncos in the rain and ending Denver's six-game winning streak in the week Aaron Rodgers was benched and released \u2014 which rolled to the Ohio State rout on Nov 29 when rivalry Saturday settled; the Steelers result stays pinned as a body result in the Nov 28 block below. This pin earlier held the Nov 27 Eagles headline — Philadelphia stunned Dallas 39-38 at AT&T Stadium, erasing a 21-point third-quarter deficit for the largest Thanksgiving comeback in NFL history and winning on Elliott's 59-yard field goal with two seconds left — which rolled to the Steelers rout on Nov 28 when Black Friday settled; the Eagles result stays pinned as a body result in the Nov 27 block below. This pin earlier held the Nov 25 Miami headline — Miami (OH) stunned Western Michigan 28-24 on Tuesday night in Kalamazoo, freshman Bellisari accounting for four touchdowns in just his second start and Knighten's end-zone interception with 26 seconds left keeping the RedHawks' MAC title-game hopes alive — which rolled to the Eagles comeback on Nov 27 when Thanksgiving settled; the Miami result stays pinned as a body result in the Nov 25 block below. This pin earlier held the Nov 24 Washington headline — Miami (OH) stunned Western Michigan 28-24 in Kalamazoo, freshman Bellisari accounting for four touchdowns in just his second start and Knighten's end-zone interception with 26 seconds left keeping the RedHawks' MAC title-game hopes alive (this pin held the Nov 24 Washington headline — Washington stunned Cincinnati 22-20 on Monday night in Landover, Daniels driving 64 yards in the final 39 seconds for Stevens' fifth field goal as time expired, snapping the Bengals' five-game winning streak and closing Week 12 — which rolled to the Miami upset on Nov 25 when Tuesday's MACtion settled; the Washington result stays pinned as a body result in the Nov 24 block below. This pin earlier held the Nov 23 San Francisco headline — San Francisco dismantled Minnesota 35-10 in Mexico City, Purdy's three TD passes hanging 35 points on the league's stingiest defense with the 49ers alone atop the NFC at 9-1 — which rolled to the Washington walk-off on Nov 24 when the band rolled to its Nov 24-Nov 30 window; the 49ers result stays pinned as a body result in the Nov 23 block below. This pin earlier held the Nov 22 Michigan headline — Michigan toppled unbeaten No. 4 UCLA 18-16 in triple overtime at the Big House, Underwood's two-point conversion pass to Hoffman winning it after the Bruins tied the game with 10 seconds left in regulation — which rolled to the 49ers rout on Nov 23; the Michigan result stays pinned as a body result in the Nov 22 block below, and the Nov 16 Burrow headline it replaced stays pinned there)");
 ok(band.indexOf("Buffalo beat Minnesota 23–6 (Final)") >= 0 &&
    band.indexOf("Josh Allen was 21-of-31 for 234 yards") >= 0 &&
    band.indexOf("25-yard touchdown pass to Keleki Latu") >= 0 &&
@@ -1796,8 +1796,8 @@ ok(nflTickers.indexOf("KXNFLGAME-26NOV16LACBAL") === -1 &&
    nflTickers.indexOf("KXNFLGAME-26NOV30CARTB") >= 0,
    "kalshi-nfl.json settled the Week 11 closer (the Los Angeles Chargers at Baltimore gone), kept Week 12's opener (Indianapolis vs Houston, Nov 19) at the head on Nov 17 and added the 16-game Thanksgiving-week slate (Green Bay at the Los Angeles Rams, Nov 25 through Carolina at Tampa Bay, Nov 30 — set-diff matched new_games exactly) — the opener settled Nov 19 (Houston won 26-3) and its settlement is pinned in the Nov 20 block below; the Thanksgiving Eve head this pin kept (Green Bay at the Los Angeles Rams) settled Nov 25 (the Rams won 26-13, Final) and its settlement is pinned in the Nov 27 block below");
 ok(ncaafTickers.indexOf("KXNCAAFGAME-26NOV17BALLOHIO") === -1 &&
-   ncaafTickers.indexOf("KXNCAAFGAME-26NOV28USCUCLA") >= 0,
-   "kalshi-ncaaf.json settles the Tuesday MACtion head (Ball St. vs Ohio gone — this pin kept it on Nov 17; Ohio won 35-28 (Final) and the settlement is pinned in the Nov 18 block below) and keeps the six new Nov 28 games added Nov 17 (USC vs UCLA among them — set-diff matches new_games exactly)");
+   ncaafTickers.indexOf("KXNCAAFGAME-26NOV28USCUCLA") === -1,
+   "kalshi-ncaaf.json settles the Tuesday MACtion head (Ball St. vs Ohio gone — this pin kept it on Nov 17; Ohio won 35-28 (Final) and the settlement is pinned in the Nov 18 block below) and keeps the six new Nov 28 games added Nov 17 (USC vs UCLA among them — set-diff matches new_games exactly); the Saturday slate this pin tracked then settled Nov 28 (all Finals) and championship week now heads the board, pinned in the Nov 29 block below");
 ok(band.indexOf("Week 11 closed Monday night in Baltimore, where the Los Angeles Chargers beat Baltimore 23–20 (Final)") >= 0 &&
    band.indexOf("Herbert's 22-yard scoring run on the Chargers' first possession gave Los Angeles a lead it never relinquished") >= 0 &&
    band.indexOf("Hampton powered in from the 1 on fourth down with 1:56 left in the half to make it 17–7 and finished with 105 rushing yards") >= 0 &&
@@ -2423,8 +2423,8 @@ ok(nflTickers.indexOf("KXNFLGAME-26NOV23CINWAS") === -1 &&
    nflTickers.indexOf("KXNFLGAME-26DEC07DALSEA") >= 0 &&
    ncaafTickers.indexOf("KXNCAAFGAME-26NOV24MOHWMU") === -1 &&
    ncaafTickers.indexOf("KXNCAAFGAME-26NOV24KENTEMU") === -1 &&
-   ncaafTickers.indexOf("KXNCAAFGAME-26NOV28ILLNW") >= 0,
-   "kalshi snapshots settle Monday night's Week 12 closer (Cincinnati at Washington gone \u2014 Washington won 22-20, Final), head the NFL board with Thanksgiving Eve (Green Bay at the Los Angeles Rams) and add Week 14's first 14 games (Kansas City at the Los Angeles Rams through Dallas at Seattle), with the MACtion pair then heading the NCAAF board and Illinois vs Northwestern the one new college game \u2014 the pair settled Tuesday night (Miami (OH) won 28-24, Eastern Michigan won 17-12) and its settlement is pinned in the Nov 25 block below; the Thanksgiving Eve head this pin kept settled Nov 25 (the Rams won 26-13, Final) and Black Friday (Denver at Pittsburgh) now heads the board, pinned in the Nov 27 block below; Black Friday settled Nov 27 (Pittsburgh won 27-5, Final) and Sunday's slate (Atlanta vs Minnesota) now heads the board, pinned in the Nov 28 block below");
+   ncaafTickers.indexOf("KXNCAAFGAME-26NOV28ILLNW") === -1,
+   "kalshi snapshots settle Monday night's Week 12 closer (Cincinnati at Washington gone \u2014 Washington won 22-20, Final), head the NFL board with Thanksgiving Eve (Green Bay at the Los Angeles Rams) and add Week 14's first 14 games (Kansas City at the Los Angeles Rams through Dallas at Seattle), with the MACtion pair then heading the NCAAF board and Illinois vs Northwestern the one new college game \u2014 the pair settled Tuesday night (Miami (OH) won 28-24, Eastern Michigan won 17-12) and its settlement is pinned in the Nov 25 block below; the Thanksgiving Eve head this pin kept settled Nov 25 (the Rams won 26-13, Final) and Black Friday (Denver at Pittsburgh) now heads the board, pinned in the Nov 27 block below; Black Friday settled Nov 27 (Pittsburgh won 27-5, Final) and Sunday's slate (Atlanta vs Minnesota) now heads the board, pinned in the Nov 28 block below; the Saturday slate this pin tracked then settled Nov 28 (all Finals) and championship week now heads the board, pinned in the Nov 29 block below");
 ok(band.indexOf("Washington beat Cincinnati 22\u201320 (Final) at Northwest Stadium") >= 0 &&
    band.indexOf("rookie Drew Stevens kicked five field goals, all in the second half, the last a 26-yarder as time expired") >= 0 &&
    band.indexOf("taking over at his own 28 with 39 seconds left and no timeouts after Evan McPherson's 56-yard field goal had put Cincinnati ahead 20\u201319 with 46 seconds left") >= 0 &&
@@ -2484,14 +2484,13 @@ ok(band.indexOf("College football's next slate is tonight's Tuesday MACtion \u20
 ok(ncaafTickers.indexOf("KXNCAAFGAME-26NOV24MOHWMU") === -1 &&
    ncaafTickers.indexOf("KXNCAAFGAME-26NOV24KENTEMU") === -1 &&
    ncaafTickers.indexOf("KXNCAAFGAME-26NOV27BUFFAKR") === -1 &&
-   ncaafTickers[0] === "KXNCAAFGAME-26NOV28ALBYLEH" &&
-   ncaafTickers.indexOf("KXNCAAFGAME-26NOV28ALBYLEH") >= 0 &&
-   ncaafTickers.indexOf("KXNCAAFGAME-26NOV28HARVMONM") >= 0 &&
-   ncaafTickers.indexOf("KXNCAAFGAME-26NOV28DAYTNTC") >= 0 &&
-   ncaafTickers.indexOf("KXNCAAFGAME-26NOV28IWMONT") >= 0 &&
+   ncaafTickers.indexOf("KXNCAAFGAME-26NOV28ALBYLEH") === -1 &&
+   ncaafTickers.indexOf("KXNCAAFGAME-26NOV28HARVMONM") === -1 &&
+   ncaafTickers.indexOf("KXNCAAFGAME-26NOV28DAYTNTC") === -1 &&
+   ncaafTickers.indexOf("KXNCAAFGAME-26NOV28IWMONT") === -1 &&
    nflTickers.indexOf("KXNFLGAME-26NOV27DENPIT") === -1 &&
    nflTickers[0] === "KXNFLGAME-26NOV29ATLMIN",
-   "kalshi snapshots settle Tuesday's MACtion pair (Miami (OH) at Western Michigan and Kent St. at Eastern Michigan gone \u2014 Miami won 28-24 and Eastern Michigan won 17-12, both Finals), head the NCAAF board with Thanksgiving night (TCU at Texas Tech) and add four Saturday Nov 28 games (Albany vs Lehigh, Harvard vs Monmouth, Dayton vs Tennessee Tech, Incarnate Word vs Montana), with Thanksgiving Eve (Green Bay at the Los Angeles Rams) still heading the NFL board on Nov 25 \u2014 both heads settled (the Rams won 26-13 and Texas Tech won 48-27, both Finals), Black Friday (Denver at Pittsburgh) now heads the NFL board and Friday's Buffalo vs Akron heads the NCAAF board; the settlements are pinned in the Nov 27 block below \u2014 both heads then settled Nov 27 (Pittsburgh won 27-5 and Buffalo won 17-9, both Finals) and Sunday's NFL slate (Atlanta vs Minnesota) and Saturday's college slate (Albany vs Lehigh) now head the boards, pinned in the Nov 28 block below");
+   "kalshi snapshots settle Tuesday's MACtion pair (Miami (OH) at Western Michigan and Kent St. at Eastern Michigan gone \u2014 Miami won 28-24 and Eastern Michigan won 17-12, both Finals), head the NCAAF board with Thanksgiving night (TCU at Texas Tech) and add four Saturday Nov 28 games (Albany vs Lehigh, Harvard vs Monmouth, Dayton vs Tennessee Tech, Incarnate Word vs Montana), with Thanksgiving Eve (Green Bay at the Los Angeles Rams) still heading the NFL board on Nov 25 \u2014 both heads settled (the Rams won 26-13 and Texas Tech won 48-27, both Finals), Black Friday (Denver at Pittsburgh) now heads the NFL board and Friday's Buffalo vs Akron heads the NCAAF board; the settlements are pinned in the Nov 27 block below \u2014 both heads then settled Nov 27 (Pittsburgh won 27-5 and Buffalo won 17-9, both Finals) and Sunday's NFL slate (Atlanta vs Minnesota) and Saturday's college slate (Albany vs Lehigh) now head the boards, pinned in the Nov 28 block below; the Saturday slate this pin tracked then settled Nov 28 (all Finals) and championship week now heads the board, pinned in the Nov 29 block below");
 ok(band.indexOf("Miami (OH) beat Western Michigan 28\u201324 (Final) at Waldo Stadium in Kalamazoo") >= 0 &&
    band.indexOf("freshman Drew Bellisari, in just his second start, accounted for four touchdowns (13-of-26 for 214 yards and two touchdown passes, plus 93 rushing yards and two more scores on the ground)") >= 0 &&
    band.indexOf("his 12-yard scoring run with 5:40 left put Miami back ahead 28\u201324 after Jalen Buckley's 23-yard touchdown run (126 yards and two scores on 19 carries) had given the Broncos the lead with 8:02 left") >= 0 &&
@@ -2578,13 +2577,13 @@ ok(nflTickers.indexOf("KXNFLGAME-26NOV25GBLAR") === -1 &&
    "kalshi-nfl.json settles Thanksgiving Eve and the Thanksgiving Day tripleheader (Green Bay at the Los Angeles Rams, Chicago at Detroit, Philadelphia at Dallas and Kansas City at Buffalo gone — the Rams won 26-13, Chicago won 39-35, Philadelphia won 39-38 and Buffalo won 13-10, all Finals) and heads the board with Black Friday (Denver at Pittsburgh) — Black Friday settled Nov 27 (Pittsburgh won 27-5, Final) and Sunday's slate (Atlanta vs Minnesota) now heads the board, pinned in the Nov 28 block below");
 ok(ncaafTickers.indexOf("KXNCAAFGAME-26NOV26TCUTTU") === -1 &&
    ncaafTickers.indexOf("KXNCAAFGAME-26NOV27BUFFAKR") === -1 &&
-   ncaafTickers[0] === "KXNCAAFGAME-26NOV28ALBYLEH" &&
-   ncaafTickers.indexOf("KXNCAAFGAME-26NOV28IDSTUND") >= 0 &&
-   ncaafTickers.indexOf("KXNCAAFGAME-26NOV28WIUWEB") >= 0 &&
-   ncaafTickers.indexOf("KXNCAAFGAME-26NOV28ILSTPEAY") >= 0 &&
-   ncaafTickers.indexOf("KXNCAAFGAME-26NOV28LIUNAU") >= 0 &&
+   ncaafTickers.indexOf("KXNCAAFGAME-26NOV28ALBYLEH") === -1 &&
+   ncaafTickers.indexOf("KXNCAAFGAME-26NOV28IDSTUND") === -1 &&
+   ncaafTickers.indexOf("KXNCAAFGAME-26NOV28WIUWEB") === -1 &&
+   ncaafTickers.indexOf("KXNCAAFGAME-26NOV28ILSTPEAY") === -1 &&
+   ncaafTickers.indexOf("KXNCAAFGAME-26NOV28LIUNAU") === -1 &&
    ncaafTickers.indexOf("KXNCAAFGAME-26DEC04UTAHTTU") >= 0,
-   "kalshi-ncaaf.json settles Thanksgiving night (TCU at Texas Tech gone — Texas Tech won 48-27, Final), heads the board with Friday's Buffalo vs Akron and adds five games (Idaho St. vs North Dakota, Western Illinois vs Weber St., Illinois St. vs Austin Peay, LIU vs Northern Arizona, and the Dec. 4 Big 12 Championship: Utah vs Texas Tech) — Friday's slate then settled Nov 27 (Buffalo won 17-9, Final, among 13 dropped games) and Saturday's slate (Albany vs Lehigh) now heads the board, pinned in the Nov 28 block below");
+   "kalshi-ncaaf.json settles Thanksgiving night (TCU at Texas Tech gone — Texas Tech won 48-27, Final), heads the board with Friday's Buffalo vs Akron and adds five games (Idaho St. vs North Dakota, Western Illinois vs Weber St., Illinois St. vs Austin Peay, LIU vs Northern Arizona, and the Dec. 4 Big 12 Championship: Utah vs Texas Tech) — Friday's slate then settled Nov 27 (Buffalo won 17-9, Final, among 13 dropped games) and Saturday's slate (Albany vs Lehigh) now heads the board, pinned in the Nov 28 block below; the Saturday slate this pin tracked then settled Nov 28 (all Finals) and championship week now heads the board, pinned in the Nov 29 block below");
 ok(band.indexOf("the Los Angeles Rams beat Green Bay 26\u201313 (Final) in the NFL's first Thanksgiving Eve game") >= 0 &&
    band.indexOf("the Rams shut Green Bay out 13\u20130 after it, running 47 times for 241 yards as Blake Corum carried 32 times for a career-high 184 yards") >= 0 &&
    band.indexOf("Jordan Love (17-of-29 for 198 yards and a touchdown) threw two second-half interceptions") >= 0 &&
@@ -2669,10 +2668,10 @@ ok(nflTickers.indexOf("KXNFLGAME-26NOV27DENPIT") === -1 &&
    nflTickers[0] === "KXNFLGAME-26NOV29ATLMIN",
    "kalshi-nfl.json settles Black Friday (Denver at Pittsburgh gone \u2014 Pittsburgh won 27-5, Final) and heads the board with Sunday's ten-game slate (Atlanta vs Minnesota)");
 ok(["KXNCAAFGAME-26NOV27AFAUNM", "KXNCAAFGAME-26NOV27APPUSA", "KXNCAAFGAME-26NOV27BUFFAKR", "KXNCAAFGAME-26NOV27FLAFSU", "KXNCAAFGAME-26NOV27MINNWIS", "KXNCAAFGAME-26NOV27MSSTMISS", "KXNCAAFGAME-26NOV27NDSUSJSU", "KXNCAAFGAME-26NOV27NEBIOWA", "KXNCAAFGAME-26NOV27TEMMEM", "KXNCAAFGAME-26NOV27TEXTXAM", "KXNCAAFGAME-26NOV27TLSAUTSA", "KXNCAAFGAME-26NOV27TOLOHIO", "KXNCAAFGAME-26NOV27WVUUTAH"].every(function(t){ return ncaafTickers.indexOf(t) === -1; }) &&
-   ncaafTickers[0] === "KXNCAAFGAME-26NOV28ALBYLEH" &&
+   ncaafTickers.indexOf("KXNCAAFGAME-26NOV28ALBYLEH") === -1 &&
    ncaafTickers.indexOf("KXNCAAFGAME-26DEC05TEXUGA") >= 0 &&
    ncaafTickers.indexOf("KXNCAAFGAME-26DEC05TOLBUFF") >= 0,
-   "kalshi-ncaaf.json settles the whole Friday slate (all 13 Nov 27 games gone \u2014 Buffalo won 17-9, Texas won 16-6, Utah won 52-28, Toledo won 34-31 among them, all Finals), heads the board with Saturday's rivalry slate (Albany vs Lehigh) and adds the two Dec. 5 title games (the SEC Championship: Texas vs Georgia; the MAC Championship: Toledo vs Buffalo)");
+   "kalshi-ncaaf.json settles the whole Friday slate (all 13 Nov 27 games gone \u2014 Buffalo won 17-9, Texas won 16-6, Utah won 52-28, Toledo won 34-31 among them, all Finals), heads the board with Saturday's rivalry slate (Albany vs Lehigh) and adds the two Dec. 5 title games (the SEC Championship: Texas vs Georgia; the MAC Championship: Toledo vs Buffalo); the Saturday slate this pin tracked then settled Nov 28 (all Finals) and championship week now heads the board, pinned in the Nov 29 block below");
 ok(band.indexOf("Pittsburgh beat Denver 27\u20135 (Final)") >= 0 &&
    band.indexOf("Pittsburgh scored on a fumble recovery in the end zone and a 36-yard interception return before halftime, Bo Nix threw two interceptions without a touchdown pass") >= 0 &&
    band.indexOf("Denver's only points were a safety and a 44-yard field goal before Chris Boswell's 33-yard field goal closed the scoring") >= 0 &&
@@ -2691,8 +2690,90 @@ ok(band.indexOf("No. 2 Utah beat West Virginia 52\u201328 (Final) to finish the 
    "spotlight reports Friday's other headliners: No. 2 Utah beat West Virginia 52-28 to finish 12-0 ahead of the Dec. 4 Big 12 title game against Texas Tech; Buffalo beat Akron 17-9 at InfoCision Stadium behind Burch's 130 rushing yards and 43-yard TD and Wright's 21-yard TD pass to Shelton, 9-3 (7-1) Buffalo clinching its MAC title-game place while 2-10 (1-7) Akron outgained the Bulls 304-235 in its finale (AP); and Toledo beat Ohio 34-31 to join Buffalo in the Dec. 5 title game at Ford Field");
 ok(band.indexOf("No. 22 Ole Miss won the Egg Bowl over Mississippi State 41\u201317, No. 13 Iowa beat No. 25 Nebraska 31\u20137, No. 20 Florida beat Florida State 26\u201310, UTSA beat Tulsa 28\u201322, Temple rallied from 31\u201314 down after three quarters to beat Memphis 35\u201331, Wisconsin beat Minnesota 28\u20135, New Mexico beat Air Force 42\u201319, South Alabama beat Appalachian State 20\u201313, and North Dakota State beat San Jose State 38\u201331 (NCAA.com)") >= 0,
    "spotlight rounds up Friday's remaining Finals: Ole Miss 41-17 in the Egg Bowl, Iowa 31-7 over Nebraska, Florida 26-10 over Florida State, UTSA 28-22 over Tulsa, Temple's 35-31 comeback from 31-14 down after three quarters against Memphis, Wisconsin 28-5, New Mexico 42-19, South Alabama 20-13 and North Dakota State 38-31 (NCAA.com)");
-ok(band.indexOf("Week 13 continues today, Saturday, Nov 28, with the rivalry slate \u2014 Michigan at Ohio State among the headliners \u2014 heading the Kalshi NCAAF board, then Sunday's ten-game NFL slate on Nov 29, which now heads the Kalshi NFL board, and Monday night's closer on Nov 30, when Carolina visits Tampa Bay") >= 0,
-   "spotlight names the closing slates of the Nov 24-Nov 30 window: Saturday's rivalry slate (Michigan at Ohio State among the headliners) heads the Kalshi NCAAF board today, Sunday's ten-game NFL slate on Nov 29 now heads the Kalshi NFL board, and Monday night's Nov 30 closer (Carolina at Tampa Bay) ends the week");
+ok(band.indexOf("Week 13 concludes today, Sunday, Nov 29, with the ten-game NFL slate") >= 0 &&
+   band.indexOf("Monday night's closer on Nov 30, when Carolina visits Tampa Bay") >= 0,
+   "spotlight names the closing slates of the Nov 24-Nov 30 window: Sunday's ten-game NFL slate on Nov 29 heads the Kalshi NFL board today and Monday night's Nov 30 closer (Carolina at Tampa Bay) ends the week (this pin held the Nov 28 framing \u2014 Saturday's rivalry slate heading the NCAAF board \u2014 which settled Nov 28, Ohio State winning 45-0, Final; the Saturday settlement is pinned in the Nov 29 block below)");
+/* The Nov 29 snapshot (fetched 18:49Z NFL / 18:49Z MLB /
+   18:49Z NCAAF) settles the whole Saturday rivalry slate
+   \u2014 all 62 Nov 28 games drop out of the NCAAF snapshot.
+   NFL state: 25 games, 26 moves, 0 new, 0 dropped \u2014
+   Sunday's ten-game slate (Atlanta vs Minnesota first)
+   still heads the board on game day. NCAAF state: 19
+   games, 6 moves, 13 new (Thu Dec 4: Jacksonville St. vs
+   Liberty and the Sun Belt Championship, Louisiana Tech
+   vs Georgia Southern; Sat Dec 5: Tennessee Tech vs
+   Youngstown St., North Dakota vs Mercer, Lehigh vs
+   Stephen F. Austin, Austin Peay vs Lamar, Harvard vs
+   Montana St., Weber St. vs South Dakota St., Montana vs
+   Tarleton St., the Big Ten Championship, Indiana vs
+   UCLA, the American Championship, North Texas vs UTSA,
+   and Northern Arizona vs South Dakota; Sat Dec 12: Navy
+   vs Army) \u2014 championship week (Jacksonville St. vs
+   Liberty first) heads the board. History: 2,416 tickers,
+   max 41 points, 37,036 total points (36,948 + 50 NFL +
+   0 MLB + 38 NCAAF = exactly one append per priced
+   market, verified against the pre-fetch backup;
+   per-ticker delta distribution 0/1 only, +26 tickers =
+   the 13 new games' 26 markets). The Finals (all
+   cross-checked): Ohio State beat Michigan 45-0 in The
+   Game at Ohio Stadium (Detroit Free Press / FOX Sports
+   / theScore) \u2014 the largest margin in rivalry history,
+   Ohio State's first shutout of Michigan since 1962,
+   Jackson 170 rushing yards and three TDs, Smith three
+   TD catches (the record-breaker on fourth-and-13 with
+   1:45 left), Fahey 253 yards and three TDs, 484-150
+   total yards, Underwood held to 86 passing yards,
+   Michigan 6-6 (3-6) and Ohio State 8-4 (6-3). Auburn
+   stunned No. 6 Alabama 30-23 in the Iron Bowl (NBC
+   Sports) \u2014 the 14\u00bd-point underdogs, back-to-back
+   Alabama fumbles while leading 23-21 handing Auburn 10
+   points, Brown's runs sealing it, Alabama's playoff
+   hopes likely ended. Washington beat No. 14 Oregon
+   33-27 in double overtime in Eugene (NBC Sports) \u2014
+   the 15\u00bd-point underdogs, Oregon's missed
+   game-winning extra point late in regulation and missed
+   go-ahead kick in the first overtime, ending Oregon's
+   playoff hopes and Big Ten title bid. Indiana beat
+   Purdue 41-14 and meets UCLA in the Dec. 5 Big Ten
+   title game despite USC's 45-10 rout of UCLA. The rest
+   of the headliners: No. 1 Georgia 63-0 over Georgia
+   Tech, Notre Dame 52-17 over Syracuse (11-1), No. 4
+   Miami 45-11 over Boston College (Mensah's career-high
+   431 yards and five TDs), Wake Forest 31-7 over Duke
+   setting up the Dec. 5 ACC title game against Miami.
+   Saturday's remaining Finals: Kentucky 24-21 over
+   Louisville in overtime, Clemson 21-17 over South
+   Carolina, Tennessee 26-12 over Vanderbilt, BYU 42-0
+   over Cincinnati, Northwestern 31-17 over Illinois,
+   Penn State 27-26 over Maryland, Michigan State 25-21
+   over Rutgers (NCAA.com). The band (same Nov 24-Nov 30
+   window) now headlines the Ohio State rout, reports the
+   Saturday Finals, and names Sunday's ten-game NFL slate,
+   Monday night's Carolina at Tampa Bay closer and
+   championship week as the closing slates. */
+ok(nflTickers[0] === "KXNFLGAME-26NOV29ATLMIN" &&
+   nflTickers.indexOf("KXNFLGAME-26NOV30CARTB") >= 0,
+   "kalshi-nfl.json keeps Sunday's ten-game slate heading the board on game day (Atlanta vs Minnesota first, Monday night's Carolina at Tampa Bay closer still listed) \u2014 no NFL game settled in this snapshot");
+ok(["KXNCAAFGAME-26NOV28ALBYLEH", "KXNCAAFGAME-26NOV28CMUBALL", "KXNCAAFGAME-26NOV28HARVMONM", "KXNCAAFGAME-26NOV28MASSBGSU", "KXNCAAFGAME-26NOV28MICHOSU", "KXNCAAFGAME-26NOV28NCSTUNC", "KXNCAAFGAME-26NOV28ILLNW", "KXNCAAFGAME-26NOV28IDSTUND", "KXNCAAFGAME-26NOV28KENNWKU", "KXNCAAFGAME-26NOV28USMODU", "KXNCAAFGAME-26NOV28DAYTNTC", "KXNCAAFGAME-26NOV28GRAMSOU", "KXNCAAFGAME-26NOV28LIBMOSU", "KXNCAAFGAME-26NOV28NMSUMTU", "KXNCAAFGAME-26NOV28SHSUFIU", "KXNCAAFGAME-26NOV28ARMYRICE", "KXNCAAFGAME-26NOV28BAYHOU", "KXNCAAFGAME-26NOV28BCMIA", "KXNCAAFGAME-26NOV28CCARJMU", "KXNCAAFGAME-26NOV28CINBYU", "KXNCAAFGAME-26NOV28CONNWYO", "KXNCAAFGAME-26NOV28DUKEWAKE", "KXNCAAFGAME-26NOV28FAUECU", "KXNCAAFGAME-26NOV28GTUGA", "KXNCAAFGAME-26NOV28KSUISU", "KXNCAAFGAME-26NOV28KUOKST", "KXNCAAFGAME-26NOV28LOUUK", "KXNCAAFGAME-26NOV28LSUARK", "KXNCAAFGAME-26NOV28LTGASO", "KXNCAAFGAME-26NOV28MRSHULM", "KXNCAAFGAME-26NOV28MSURUTG", "KXNCAAFGAME-26NOV28NAVYCHAR", "KXNCAAFGAME-26NOV28NDSYR", "KXNCAAFGAME-26NOV28OKLAMIZZ", "KXNCAAFGAME-26NOV28PITTCAL", "KXNCAAFGAME-26NOV28PSUMD", "KXNCAAFGAME-26NOV28PURIND", "KXNCAAFGAME-26NOV28SCARCLEM", "KXNCAAFGAME-26NOV28SMUSTAN", "KXNCAAFGAME-26NOV28TROYARST", "KXNCAAFGAME-26NOV28TULNUSF", "KXNCAAFGAME-26NOV28UABUNT", "KXNCAAFGAME-26NOV28UCFCOLO", "KXNCAAFGAME-26NOV28ULLGAST", "KXNCAAFGAME-26NOV28UVAVT", "KXNCAAFGAME-26NOV28WIUWEB", "KXNCAAFGAME-26NOV28JVSTDEL", "KXNCAAFGAME-26NOV28USCUCLA", "KXNCAAFGAME-26NOV28UTEPNIU", "KXNCAAFGAME-26NOV28ILSTPEAY", "KXNCAAFGAME-26NOV28LIUNAU", "KXNCAAFGAME-26NOV28BSUCSU", "KXNCAAFGAME-26NOV28SDSUWSU", "KXNCAAFGAME-26NOV28TENNVAN", "KXNCAAFGAME-26NOV28AUBALA", "KXNCAAFGAME-26NOV28WASHORE", "KXNCAAFGAME-26NOV28IWMONT", "KXNCAAFGAME-26NOV28ASUARIZ", "KXNCAAFGAME-26NOV28NEVUNLV", "KXNCAAFGAME-26NOV28TXSTUSU", "KXNCAAFGAME-26NOV28ORSTFRES", "KXNCAAFGAME-26NOV28SACHAW"].every(function(t){ return ncaafTickers.indexOf(t) === -1; }) &&
+   ncaafTickers[0] === "KXNCAAFGAME-26DEC04JVSTLIB" &&
+   ncaafTickers.indexOf("KXNCAAFGAME-26DEC05INDUCLA") >= 0 &&
+   ncaafTickers.indexOf("KXNCAAFGAME-26DEC12NAVYARMY") >= 0,
+   "kalshi-ncaaf.json settles the whole Saturday rivalry slate (all 62 Nov 28 games gone \u2014 Ohio State won 45-0, Auburn won 30-23 and Washington won 33-27 in double overtime among them, all Finals), heads the board with championship week (Jacksonville St. vs Liberty) and adds 13 games including the Big Ten Championship (Indiana vs UCLA) and Army-Navy (Dec 12)");
+ok(band.indexOf("Ohio State beat Michigan 45\u20130 (Final)") >= 0 &&
+   band.indexOf("Bo Jackson ran for 170 yards and three touchdowns, Jeremiah Smith caught three touchdown passes \u2014 the record-breaker on fourth-and-13 with 1:45 left") >= 0 &&
+   band.indexOf("the Buckeyes (8\u20134) outgained Michigan 484\u2013150 and held Bryce Underwood to 86 passing yards") >= 0 &&
+   band.indexOf("Michigan (6\u20136) suffered its most lopsided loss in series history (Detroit Free Press / FOX Sports)") >= 0,
+   "spotlight reports The Game: Ohio State beat Michigan 45-0, the largest margin in rivalry history and Ohio State's first shutout of Michigan since 1962, Jackson's 170 rushing yards and three TDs, Smith's three TD catches including the record-breaker on fourth-and-13 with 1:45 left, Fahey's 253 yards and three scores, 484-150 total yards with Underwood held to 86, and 6-6 Michigan's most lopsided loss in series history (Detroit Free Press / FOX Sports)");
+ok(band.indexOf("Auburn stunned No. 6 Alabama 30\u201323 (Final) in the Iron Bowl") >= 0 &&
+   band.indexOf("back-to-back Alabama fumbles while leading 23\u201321 handed Auburn 10 points, and Byrum Brown's runs sealed it as the 14\u00bd-point underdogs likely knocked Alabama out of College Football Playoff contention") >= 0 &&
+   band.indexOf("Washington beat No. 14 Oregon 33\u201327 in double overtime (Final) in Eugene, the 15\u00bd-point underdogs ending Oregon's playoff hopes and its Big Ten title-game bid") >= 0 &&
+   band.indexOf("Indiana beat Purdue 41\u201314 (Final), and Indiana and UCLA will meet for the title on Dec. 5 despite USC's 45\u201310 rout of UCLA") >= 0,
+   "spotlight reports Saturday night's playoff shakeup: Auburn stunned No. 6 Alabama 30-23 in the Iron Bowl (back-to-back fumbles while leading 23-21 handing Auburn 10 points, Brown sealing it, the 14.5-point underdogs likely ending Alabama's playoff hopes) and Washington beat No. 14 Oregon 33-27 in double overtime in Eugene (the 15.5-point underdogs ending Oregon's playoff hopes and Big Ten title bid), setting the Dec. 5 Big Ten title game \u2014 Indiana (41-14 over Purdue) vs UCLA despite USC's 45-10 rout of UCLA (NBC Sports)");
+ok(band.indexOf("No. 1 Georgia beat Georgia Tech 63\u20130, Notre Dame beat Syracuse 52\u201317 to finish 11\u20131, No. 4 Miami beat Boston College 45\u201311 behind Darian Mensah's career-high 431 passing yards and five touchdown passes, and Wake Forest beat Duke 31\u20137 to set up its Dec. 5 ACC Championship Game against Miami") >= 0 &&
+   band.indexOf("Kentucky beat Louisville 24\u201321 in overtime, Clemson beat South Carolina 21\u201317, Tennessee beat Vanderbilt 26\u201312, BYU beat Cincinnati 42\u20130, Northwestern beat Illinois 31\u201317, Penn State beat Maryland 27\u201326, and Michigan State beat Rutgers 25\u201321 (NCAA.com)") >= 0,
+   "spotlight rounds up Saturday's other Finals: Georgia 63-0 over Georgia Tech, Notre Dame 52-17 over Syracuse to finish 11-1, Miami 45-11 over Boston College behind Mensah's career-high 431 yards and five TDs, Wake Forest 31-7 over Duke setting up the Dec. 5 ACC title game against Miami, plus Kentucky 24-21 in overtime, Clemson 21-17, Tennessee 26-12, BYU 42-0, Northwestern 31-17, Penn State 27-26 and Michigan State 25-21 (NCAA.com)");
+ok(band.indexOf("Week 13 concludes today, Sunday, Nov 29, with the ten-game NFL slate \u2014 Atlanta at Minnesota among the headliners \u2014 heading the Kalshi NFL board, then Monday night's closer on Nov 30, when Carolina visits Tampa Bay, while championship week now heads the Kalshi NCAAF board, opening Thursday, Dec 4 with Jacksonville State vs Liberty") >= 0,
+   "spotlight names the closing slates of the Nov 24-Nov 30 window: Sunday's ten-game NFL slate (Atlanta at Minnesota among the headliners) heads the Kalshi NFL board today, Monday night's Nov 30 closer (Carolina at Tampa Bay) ends the NFL week, and championship week heads the Kalshi NCAAF board opening Thursday, Dec 4 with Jacksonville State vs Liberty");
 ["UUoLrcjPV5PbUrUyXq5mjc_A", "UUiio0ydw439X13KyZgMIcHw", "UUvQrivswRDGK0lZ_AcUHp8g"].forEach(function(id){
   ok(band.indexOf("list=" + id) >= 0, "spotlight links the real playlist " + id);
 });

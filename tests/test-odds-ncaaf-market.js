@@ -72,10 +72,16 @@ var real = K.games(snap).filter(function(g){ return !g.settled; });
 /* Floor follows the snapshot (the watch-weekend pin discipline): the
    >= 100 floor was calibrated to a mid-season board carrying a full
    Saturday card plus the next week's slate. The Nov 22, 2026 snapshot
-   settled Saturday's 116-game card, so the board honestly carries the
-   72-game Thanksgiving-week slate (next games Tue Nov 24). 50 still
-   guards against a truncated or broken fetch, which yields near-zero. */
-assert(real.length >= 50, "real NCAAF snapshot yields a full slate (" + real.length + " games)");
+   settled Saturday's 116-game card, so the board honestly carried the
+   72-game Thanksgiving-week slate (next games Tue Nov 24), and 50
+   guarded against a truncated or broken fetch, which yields near-zero.
+   The Nov 29, 2026 snapshot settled the 62-game rivalry Saturday card,
+   so the board honestly carries the 19-game championship-week slate
+   (title games Dec 4-5 plus Army-Navy Dec 12) \u2014 the regular season
+   is over, so a mid-season floor would fail a correct snapshot. 15
+   still guards against a truncated or broken fetch (near-zero) and
+   stays above the 12-card cap this suite exercises. */
+assert(real.length >= 15, "real NCAAF snapshot yields a full slate (" + real.length + " games)");
 var realHtml = OL.marketSectionHtml(real, snap.updated_at, K.stale(snap.updated_at), snap.moves, snap.prev_at, 12);
 assert(count(realHtml, 'data-cap-extra="1"') === real.length - 12,
        "real section hides exactly games 13..N behind the cap");

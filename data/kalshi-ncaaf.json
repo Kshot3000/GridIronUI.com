@@ -1,1989 +1,69 @@
 {
- "updated_at": "2026-11-28T18:50:32Z",
+ "updated_at": "2026-11-29T18:49:49Z",
  "source": "Kalshi public trade-api v2 (server-side snapshot; browser CORS-blocked)",
  "series_ticker": "KXNCAAFGAME",
  "games": [
   {
-   "event_ticker": "KXNCAAFGAME-26NOV28ALBYLEH",
-   "title": "University at Albany vs Lehigh",
-   "sub_title": "ALBY vs LEH (Nov 28)",
-   "occ": "2026-11-28T20:00:00Z",
+   "event_ticker": "KXNCAAFGAME-26DEC04JVSTLIB",
+   "title": "Jacksonville St. vs Liberty",
+   "sub_title": "JVST vs LIB (Dec 4)",
+   "occ": "2026-12-05T02:00:00Z",
    "markets": [
     {
-     "ticker": "KXNCAAFGAME-26NOV28ALBYLEH-LEH",
-     "title": "Lehigh wins",
-     "kind": "winner",
-     "team": "Lehigh",
-     "yes_bid": 34,
-     "yes_ask": 35,
-     "last": 35,
-     "volume": "66089.95",
-     "volume_24h": "56866.63",
-     "close_time": "2026-11-30T17:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28ALBYLEH-ALBY",
-     "title": "University at Albany wins",
-     "kind": "winner",
-     "team": "University at Albany",
-     "yes_bid": 65,
-     "yes_ask": 66,
-     "last": 66,
-     "volume": "40910.03",
-     "volume_24h": "38386.06",
-     "close_time": "2026-11-30T17:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28CMUBALL",
-   "title": "Central Michigan vs Ball St.",
-   "sub_title": "CMU vs BALL (Nov 28)",
-   "occ": "2026-11-28T20:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28CMUBALL-BALL",
-     "title": "Ball St. wins",
-     "kind": "winner",
-     "team": "Ball St.",
-     "yes_bid": 49,
-     "yes_ask": 50,
-     "last": 50,
-     "volume": "73481.48",
-     "volume_24h": "71823.18",
-     "close_time": "2026-11-30T17:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28CMUBALL-CMU",
-     "title": "Central Michigan wins",
-     "kind": "winner",
-     "team": "Central Michigan",
-     "yes_bid": 50,
-     "yes_ask": 51,
-     "last": 51,
-     "volume": "153375.13",
-     "volume_24h": "148758.81",
-     "close_time": "2026-11-30T17:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28HARVMONM",
-   "title": "Harvard vs Monmouth",
-   "sub_title": "HARV vs MONM (Nov 28)",
-   "occ": "2026-11-28T20:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28HARVMONM-HARV",
-     "title": "Harvard wins",
-     "kind": "winner",
-     "team": "Harvard",
-     "yes_bid": 32,
-     "yes_ask": 33,
-     "last": 33,
-     "volume": "100557.92",
-     "volume_24h": "93907.15",
-     "close_time": "2026-11-30T17:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28HARVMONM-MONM",
-     "title": "Monmouth wins",
-     "kind": "winner",
-     "team": "Monmouth",
-     "yes_bid": 67,
-     "yes_ask": 68,
-     "last": 67,
-     "volume": "114864.36",
-     "volume_24h": "110385.76",
-     "close_time": "2026-11-30T17:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28MASSBGSU",
-   "title": "UMass vs Bowling Green",
-   "sub_title": "MASS vs BGSU (Nov 28)",
-   "occ": "2026-11-28T20:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28MASSBGSU-BGSU",
-     "title": "Bowling Green wins",
-     "kind": "winner",
-     "team": "Bowling Green",
-     "yes_bid": 59,
-     "yes_ask": 60,
-     "last": 60,
-     "volume": "11452.77",
-     "volume_24h": "9291.62",
-     "close_time": "2026-11-30T17:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28MASSBGSU-MASS",
-     "title": "UMass wins",
-     "kind": "winner",
-     "team": "UMass",
-     "yes_bid": 40,
-     "yes_ask": 41,
-     "last": 41,
-     "volume": "4615.27",
-     "volume_24h": "3810.87",
-     "close_time": "2026-11-30T17:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28MICHOSU",
-   "title": "Michigan vs Ohio St.",
-   "sub_title": "MICH vs OSU (Nov 28)",
-   "occ": "2026-11-28T20:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28MICHOSU-MICH",
-     "title": "Michigan wins",
-     "kind": "winner",
-     "team": "Michigan",
-     "yes_bid": 1,
-     "yes_ask": 2,
-     "last": 2,
-     "volume": "6657424.68",
-     "volume_24h": "6069335.36",
-     "close_time": "2026-11-30T17:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28MICHOSU-OSU",
-     "title": "Ohio St. wins",
-     "kind": "winner",
-     "team": "Ohio St.",
-     "yes_bid": 98,
-     "yes_ask": 99,
-     "last": 98,
-     "volume": "1670158.89",
-     "volume_24h": "1568843.92",
-     "close_time": "2026-11-30T17:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28NCSTUNC",
-   "title": "NC St. vs North Carolina",
-   "sub_title": "NCST vs UNC (Nov 28)",
-   "occ": "2026-11-28T20:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28NCSTUNC-NCST",
-     "title": "NC St. wins",
-     "kind": "winner",
-     "team": "NC St.",
-     "yes_bid": 6,
-     "yes_ask": 8,
-     "last": 8,
-     "volume": "372155.42",
-     "volume_24h": "354236.16",
-     "close_time": "2026-11-30T17:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28NCSTUNC-UNC",
-     "title": "North Carolina wins",
-     "kind": "winner",
-     "team": "North Carolina",
-     "yes_bid": 92,
-     "yes_ask": 94,
-     "last": 94,
-     "volume": "173374.03",
-     "volume_24h": "162136.78",
-     "close_time": "2026-11-30T17:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28ILLNW",
-   "title": "Illinois vs Northwestern",
-   "sub_title": "ILL vs NW (Nov 28)",
-   "occ": "2026-11-28T20:30:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28ILLNW-ILL",
-     "title": "Illinois wins",
-     "kind": "winner",
-     "team": "Illinois",
-     "yes_bid": 15,
-     "yes_ask": 16,
-     "last": 15,
-     "volume": "440545.21",
-     "volume_24h": "391766.68",
-     "close_time": "2026-11-30T17:30:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28ILLNW-NW",
-     "title": "Northwestern wins",
-     "kind": "winner",
-     "team": "Northwestern",
-     "yes_bid": 84,
-     "yes_ask": 85,
-     "last": 85,
-     "volume": "426080.96",
-     "volume_24h": "355683.15",
-     "close_time": "2026-11-30T17:30:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28IDSTUND",
-   "title": "Idaho St. vs North Dakota",
-   "sub_title": "IDST vs UND (Nov 28)",
-   "occ": "2026-11-28T21:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28IDSTUND-IDST",
-     "title": "Idaho St. wins",
-     "kind": "winner",
-     "team": "Idaho St.",
-     "yes_bid": 41,
-     "yes_ask": 44,
-     "last": 44,
-     "volume": "54068.73",
-     "volume_24h": "40371.81",
-     "close_time": "2026-11-30T18:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28IDSTUND-UND",
-     "title": "North Dakota wins",
-     "kind": "winner",
-     "team": "North Dakota",
-     "yes_bid": 58,
-     "yes_ask": 60,
-     "last": 62,
-     "volume": "25419.62",
-     "volume_24h": "20896.37",
-     "close_time": "2026-11-30T18:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28KENNWKU",
-   "title": "Kennesaw St. vs Western Kentucky",
-   "sub_title": "KENN vs WKU (Nov 28)",
-   "occ": "2026-11-28T21:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28KENNWKU-KENN",
-     "title": "Kennesaw St. wins",
-     "kind": "winner",
-     "team": "Kennesaw St.",
-     "yes_bid": 68,
-     "yes_ask": 70,
-     "last": 72,
-     "volume": "49132.37",
-     "volume_24h": "41093.34",
-     "close_time": "2026-11-30T18:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28KENNWKU-WKU",
-     "title": "Western Kentucky wins",
-     "kind": "winner",
-     "team": "Western Kentucky",
-     "yes_bid": 30,
-     "yes_ask": 32,
-     "last": 31,
-     "volume": "102450.39",
-     "volume_24h": "100647.46",
-     "close_time": "2026-11-30T18:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28USMODU",
-   "title": "Southern Miss vs Old Dominion",
-   "sub_title": "USM vs ODU (Nov 28)",
-   "occ": "2026-11-28T21:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28USMODU-ODU",
-     "title": "Old Dominion wins",
-     "kind": "winner",
-     "team": "Old Dominion",
-     "yes_bid": 52,
-     "yes_ask": 53,
-     "last": 53,
-     "volume": "25502.75",
-     "volume_24h": "23577.96",
-     "close_time": "2026-11-30T18:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28USMODU-USM",
-     "title": "Southern Miss wins",
-     "kind": "winner",
-     "team": "Southern Miss",
-     "yes_bid": 47,
-     "yes_ask": 48,
-     "last": 48,
-     "volume": "29771.09",
-     "volume_24h": "25279.09",
-     "close_time": "2026-11-30T18:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28DAYTNTC",
-   "title": "Dayton vs Tennessee Tech",
-   "sub_title": "DAY vs TNTC (Nov 28)",
-   "occ": "2026-11-28T22:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28DAYTNTC-DAY",
-     "title": "Dayton wins",
-     "kind": "winner",
-     "team": "Dayton",
-     "yes_bid": 9,
-     "yes_ask": 10,
-     "last": 10,
-     "volume": "255067.16",
-     "volume_24h": "220905.56",
-     "close_time": "2026-11-30T19:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28DAYTNTC-TNTC",
-     "title": "Tennessee Tech wins",
-     "kind": "winner",
-     "team": "Tennessee Tech",
-     "yes_bid": 90,
-     "yes_ask": 91,
-     "last": 91,
-     "volume": "22769.41",
-     "volume_24h": "13739.85",
-     "close_time": "2026-11-30T19:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28GRAMSOU",
-   "title": "Grambling St. vs Southern University",
-   "sub_title": "GRAM vs SOU (Nov 28)",
-   "occ": "2026-11-28T22:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28GRAMSOU-GRAM",
-     "title": "Grambling St. wins",
-     "kind": "winner",
-     "team": "Grambling St.",
-     "yes_bid": 44,
-     "yes_ask": 45,
-     "last": 45,
-     "volume": "1797.09",
-     "volume_24h": "1639.98",
-     "close_time": "2026-11-30T19:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28GRAMSOU-SOU",
-     "title": "Southern University wins",
-     "kind": "winner",
-     "team": "Southern University",
-     "yes_bid": 55,
-     "yes_ask": 56,
-     "last": 56,
-     "volume": "6977.56",
-     "volume_24h": "5149.28",
-     "close_time": "2026-11-30T19:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28LIBMOSU",
-   "title": "Liberty vs Missouri St.",
-   "sub_title": "LIB vs MOSU (Nov 28)",
-   "occ": "2026-11-28T22:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28LIBMOSU-LIB",
-     "title": "Liberty wins",
-     "kind": "winner",
-     "team": "Liberty",
-     "yes_bid": 89,
-     "yes_ask": 90,
-     "last": 90,
-     "volume": "5987.81",
-     "volume_24h": "4616.97",
-     "close_time": "2026-11-30T19:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28LIBMOSU-MOSU",
-     "title": "Missouri St. wins",
-     "kind": "winner",
-     "team": "Missouri St.",
-     "yes_bid": 10,
-     "yes_ask": 11,
-     "last": 11,
-     "volume": "16350.83",
-     "volume_24h": "8074.13",
-     "close_time": "2026-11-30T19:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28NMSUMTU",
-   "title": "New Mexico St. vs Middle Tennessee",
-   "sub_title": "NMSU vs MTU (Nov 28)",
-   "occ": "2026-11-28T22:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28NMSUMTU-MTU",
-     "title": "Middle Tennessee wins",
-     "kind": "winner",
-     "team": "Middle Tennessee",
-     "yes_bid": 60,
-     "yes_ask": 61,
-     "last": 61,
-     "volume": "14324.20",
-     "volume_24h": "10403.74",
-     "close_time": "2026-11-30T19:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28NMSUMTU-NMSU",
-     "title": "New Mexico St. wins",
-     "kind": "winner",
-     "team": "New Mexico St.",
-     "yes_bid": 39,
-     "yes_ask": 40,
-     "last": 40,
-     "volume": "1887.12",
-     "volume_24h": "1698.74",
-     "close_time": "2026-11-30T19:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28SHSUFIU",
-   "title": "Sam Houston vs Florida International",
-   "sub_title": "SHSU vs FIU (Nov 28)",
-   "occ": "2026-11-28T22:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28SHSUFIU-FIU",
-     "title": "Florida International wins",
-     "kind": "winner",
-     "team": "Florida International",
-     "yes_bid": 80,
-     "yes_ask": 82,
-     "last": 82,
-     "volume": "96111.69",
-     "volume_24h": "2964.90",
-     "close_time": "2026-11-30T19:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28SHSUFIU-SHSU",
-     "title": "Sam Houston wins",
-     "kind": "winner",
-     "team": "Sam Houston",
-     "yes_bid": 18,
-     "yes_ask": 19,
-     "last": 19,
-     "volume": "10953.75",
-     "volume_24h": "1238.86",
-     "close_time": "2026-11-30T19:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28ARMYRICE",
-   "title": "Army vs Rice",
-   "sub_title": "ARMY vs RICE (Nov 28)",
-   "occ": "2026-11-28T23:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28ARMYRICE-ARMY",
-     "title": "Army wins",
-     "kind": "winner",
-     "team": "Army",
-     "yes_bid": 62,
-     "yes_ask": 63,
-     "last": 63,
-     "volume": "35661.85",
-     "volume_24h": "31462.81",
-     "close_time": "2026-11-30T20:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28ARMYRICE-RICE",
-     "title": "Rice wins",
-     "kind": "winner",
-     "team": "Rice",
-     "yes_bid": 36,
-     "yes_ask": 37,
-     "last": 37,
-     "volume": "35219.51",
-     "volume_24h": "33793.21",
-     "close_time": "2026-11-30T20:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28BAYHOU",
-   "title": "Baylor vs Houston",
-   "sub_title": "BAY vs HOU (Nov 28)",
-   "occ": "2026-11-28T23:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28BAYHOU-BAY",
-     "title": "Baylor wins",
-     "kind": "winner",
-     "team": "Baylor",
-     "yes_bid": 40,
-     "yes_ask": 41,
-     "last": 41,
-     "volume": "16210.23",
-     "volume_24h": "7559.56",
-     "close_time": "2026-11-30T20:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28BAYHOU-HOU",
-     "title": "Houston wins",
-     "kind": "winner",
-     "team": "Houston",
-     "yes_bid": 58,
-     "yes_ask": 59,
-     "last": 59,
-     "volume": "99569.50",
-     "volume_24h": "29265.05",
-     "close_time": "2026-11-30T20:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28BCMIA",
-   "title": "Boston College vs Miami (FL)",
-   "sub_title": "BC vs MIA (Nov 28)",
-   "occ": "2026-11-28T23:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28BCMIA-BC",
-     "title": "Boston College wins",
-     "kind": "winner",
-     "team": "Boston College",
-     "yes_bid": 0,
-     "yes_ask": 1,
-     "last": 1,
-     "volume": "1820258.54",
-     "volume_24h": "1758124.91",
-     "close_time": "2026-11-30T20:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28BCMIA-MIA",
-     "title": "Miami (FL) wins",
-     "kind": "winner",
-     "team": "Miami (FL)",
-     "yes_bid": 99,
-     "yes_ask": 100,
-     "last": 99,
-     "volume": "527240.82",
-     "volume_24h": "518082.12",
-     "close_time": "2026-11-30T20:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28CCARJMU",
-   "title": "Coastal Carolina vs James Madison",
-   "sub_title": "CCAR vs JMU (Nov 28)",
-   "occ": "2026-11-28T23:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28CCARJMU-CCAR",
-     "title": "Coastal Carolina wins",
-     "kind": "winner",
-     "team": "Coastal Carolina",
-     "yes_bid": 11,
-     "yes_ask": 12,
-     "last": 11,
-     "volume": "24524.92",
-     "volume_24h": "9302.64",
-     "close_time": "2026-11-30T20:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28CCARJMU-JMU",
-     "title": "James Madison wins",
-     "kind": "winner",
-     "team": "James Madison",
-     "yes_bid": 88,
-     "yes_ask": 89,
-     "last": 89,
-     "volume": "10427.09",
-     "volume_24h": "4819.82",
-     "close_time": "2026-11-30T20:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28CINBYU",
-   "title": "Cincinnati vs BYU",
-   "sub_title": "CIN vs BYU (Nov 28)",
-   "occ": "2026-11-28T23:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28CINBYU-BYU",
-     "title": "BYU wins",
-     "kind": "winner",
-     "team": "BYU",
-     "yes_bid": 87,
-     "yes_ask": 88,
-     "last": 88,
-     "volume": "17509.22",
-     "volume_24h": "12971.09",
-     "close_time": "2026-11-30T20:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28CINBYU-CIN",
-     "title": "Cincinnati wins",
-     "kind": "winner",
-     "team": "Cincinnati",
-     "yes_bid": 12,
-     "yes_ask": 13,
-     "last": 13,
-     "volume": "120722.63",
-     "volume_24h": "100565.30",
-     "close_time": "2026-11-30T20:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28CONNWYO",
-   "title": "UConn vs Wyoming",
-   "sub_title": "CONN vs WYO (Nov 28)",
-   "occ": "2026-11-28T23:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28CONNWYO-CONN",
-     "title": "UConn wins",
-     "kind": "winner",
-     "team": "UConn",
-     "yes_bid": 60,
-     "yes_ask": 61,
-     "last": 61,
-     "volume": "835084.59",
-     "volume_24h": "818560.34",
-     "close_time": "2026-11-30T20:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28CONNWYO-WYO",
-     "title": "Wyoming wins",
-     "kind": "winner",
-     "team": "Wyoming",
-     "yes_bid": 39,
-     "yes_ask": 40,
-     "last": 40,
-     "volume": "469311.54",
-     "volume_24h": "443810.68",
-     "close_time": "2026-11-30T20:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28DUKEWAKE",
-   "title": "Duke vs Wake Forest",
-   "sub_title": "DUKE vs WAKE (Nov 28)",
-   "occ": "2026-11-28T23:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28DUKEWAKE-DUKE",
-     "title": "Duke wins",
-     "kind": "winner",
-     "team": "Duke",
-     "yes_bid": 14,
-     "yes_ask": 15,
-     "last": 15,
-     "volume": "81331.51",
-     "volume_24h": "58656.81",
-     "close_time": "2026-11-30T20:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28DUKEWAKE-WAKE",
-     "title": "Wake Forest wins",
-     "kind": "winner",
-     "team": "Wake Forest",
-     "yes_bid": 85,
-     "yes_ask": 86,
-     "last": 86,
-     "volume": "40023.67",
-     "volume_24h": "27832.21",
-     "close_time": "2026-11-30T20:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28FAUECU",
-   "title": "Florida Atlantic vs East Carolina",
-   "sub_title": "FAU vs ECU (Nov 28)",
-   "occ": "2026-11-28T23:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28FAUECU-ECU",
-     "title": "East Carolina wins",
-     "kind": "winner",
-     "team": "East Carolina",
-     "yes_bid": 29,
-     "yes_ask": 30,
-     "last": 29,
-     "volume": "113651.86",
-     "volume_24h": "97569.31",
-     "close_time": "2026-11-30T20:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28FAUECU-FAU",
-     "title": "Florida Atlantic wins",
-     "kind": "winner",
-     "team": "Florida Atlantic",
-     "yes_bid": 71,
-     "yes_ask": 72,
-     "last": 72,
-     "volume": "96208.43",
-     "volume_24h": "89864.61",
-     "close_time": "2026-11-30T20:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28GTUGA",
-   "title": "Georgia Tech vs Georgia",
-   "sub_title": "GT vs UGA (Nov 28)",
-   "occ": "2026-11-28T23:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28GTUGA-UGA",
-     "title": "Georgia wins",
-     "kind": "winner",
-     "team": "Georgia",
-     "yes_bid": 98,
-     "yes_ask": 99,
-     "last": 99,
-     "volume": "120197.37",
-     "volume_24h": "28000.17",
-     "close_time": "2026-11-30T20:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28GTUGA-GT",
-     "title": "Georgia Tech wins",
-     "kind": "winner",
-     "team": "Georgia Tech",
-     "yes_bid": 1,
-     "yes_ask": 2,
-     "last": 2,
-     "volume": "1738471.17",
-     "volume_24h": "1132765.76",
-     "close_time": "2026-11-30T20:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28KSUISU",
-   "title": "Kansas St. vs Iowa St.",
-   "sub_title": "KSU vs ISU (Nov 28)",
-   "occ": "2026-11-28T23:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28KSUISU-ISU",
-     "title": "Iowa St. wins",
-     "kind": "winner",
-     "team": "Iowa St.",
-     "yes_bid": 68,
-     "yes_ask": 69,
-     "last": 69,
-     "volume": "210121.76",
-     "volume_24h": "62426.78",
-     "close_time": "2026-11-30T20:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28KSUISU-KSU",
-     "title": "Kansas St. wins",
-     "kind": "winner",
-     "team": "Kansas St.",
-     "yes_bid": 31,
-     "yes_ask": 32,
-     "last": 32,
-     "volume": "29829.67",
-     "volume_24h": "4386.01",
-     "close_time": "2026-11-30T20:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28KUOKST",
-   "title": "Kansas vs Oklahoma St.",
-   "sub_title": "KU vs OKST (Nov 28)",
-   "occ": "2026-11-28T23:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28KUOKST-KU",
-     "title": "Kansas wins",
-     "kind": "winner",
-     "team": "Kansas",
-     "yes_bid": 33,
-     "yes_ask": 34,
-     "last": 34,
-     "volume": "5172.39",
-     "volume_24h": "4045.76",
-     "close_time": "2026-11-30T20:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28KUOKST-OKST",
-     "title": "Oklahoma St. wins",
-     "kind": "winner",
-     "team": "Oklahoma St.",
-     "yes_bid": 66,
-     "yes_ask": 67,
-     "last": 67,
-     "volume": "31274.09",
-     "volume_24h": "18778.94",
-     "close_time": "2026-11-30T20:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28LOUUK",
-   "title": "Louisville vs Kentucky",
-   "sub_title": "LOU vs UK (Nov 28)",
-   "occ": "2026-11-28T23:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28LOUUK-UK",
-     "title": "Kentucky wins",
-     "kind": "winner",
-     "team": "Kentucky",
-     "yes_bid": 59,
-     "yes_ask": 60,
-     "last": 60,
-     "volume": "1758518.16",
-     "volume_24h": "1699649.76",
-     "close_time": "2026-11-30T20:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28LOUUK-LOU",
-     "title": "Louisville wins",
-     "kind": "winner",
-     "team": "Louisville",
-     "yes_bid": 40,
-     "yes_ask": 41,
-     "last": 41,
-     "volume": "2939542.80",
-     "volume_24h": "2835024.40",
-     "close_time": "2026-11-30T20:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28LSUARK",
-   "title": "LSU vs Arkansas",
-   "sub_title": "LSU vs ARK (Nov 28)",
-   "occ": "2026-11-28T23:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28LSUARK-ARK",
-     "title": "Arkansas wins",
-     "kind": "winner",
-     "team": "Arkansas",
-     "yes_bid": 7,
-     "yes_ask": 8,
-     "last": 8,
-     "volume": "614208.87",
-     "volume_24h": "512471.07",
-     "close_time": "2026-11-30T20:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28LSUARK-LSU",
-     "title": "LSU wins",
-     "kind": "winner",
-     "team": "LSU",
-     "yes_bid": 92,
-     "yes_ask": 93,
-     "last": 93,
-     "volume": "192622.90",
-     "volume_24h": "167653.15",
-     "close_time": "2026-11-30T20:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28LTGASO",
-   "title": "Louisiana Tech vs Georgia Southern",
-   "sub_title": "LT vs GASO (Nov 28)",
-   "occ": "2026-11-28T23:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28LTGASO-GASO",
-     "title": "Georgia Southern wins",
-     "kind": "winner",
-     "team": "Georgia Southern",
-     "yes_bid": 94,
-     "yes_ask": 95,
-     "last": 95,
-     "volume": "875028.52",
-     "volume_24h": "847907.62",
-     "close_time": "2026-11-30T20:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28LTGASO-LT",
-     "title": "Louisiana Tech wins",
-     "kind": "winner",
-     "team": "Louisiana Tech",
-     "yes_bid": 5,
-     "yes_ask": 6,
-     "last": 6,
-     "volume": "500510.60",
-     "volume_24h": "474424.42",
-     "close_time": "2026-11-30T20:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28MRSHULM",
-   "title": "Marshall vs Louisiana-Monroe",
-   "sub_title": "MRSH vs ULM (Nov 28)",
-   "occ": "2026-11-28T23:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28MRSHULM-ULM",
-     "title": "Louisiana-Monroe wins",
-     "kind": "winner",
-     "team": "Louisiana-Monroe",
-     "yes_bid": 36,
-     "yes_ask": 37,
-     "last": 36,
-     "volume": "70521.37",
-     "volume_24h": "40251.35",
-     "close_time": "2026-11-30T20:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28MRSHULM-MRSH",
-     "title": "Marshall wins",
-     "kind": "winner",
-     "team": "Marshall",
-     "yes_bid": 63,
-     "yes_ask": 64,
-     "last": 65,
-     "volume": "207714.30",
-     "volume_24h": "75026.81",
-     "close_time": "2026-11-30T20:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28MSURUTG",
-   "title": "Michigan St. vs Rutgers",
-   "sub_title": "MSU vs RUTG (Nov 28)",
-   "occ": "2026-11-28T23:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28MSURUTG-MSU",
-     "title": "Michigan St. wins",
-     "kind": "winner",
-     "team": "Michigan St.",
-     "yes_bid": 54,
-     "yes_ask": 55,
-     "last": 55,
-     "volume": "69516.00",
-     "volume_24h": "56403.88",
-     "close_time": "2026-11-30T20:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28MSURUTG-RUTG",
-     "title": "Rutgers wins",
-     "kind": "winner",
-     "team": "Rutgers",
-     "yes_bid": 45,
-     "yes_ask": 46,
-     "last": 46,
-     "volume": "36480.61",
-     "volume_24h": "30800.40",
-     "close_time": "2026-11-30T20:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28NAVYCHAR",
-   "title": "Navy vs Charlotte",
-   "sub_title": "NAVY vs CHAR (Nov 28)",
-   "occ": "2026-11-28T23:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28NAVYCHAR-CHAR",
-     "title": "Charlotte wins",
-     "kind": "winner",
-     "team": "Charlotte",
-     "yes_bid": 35,
-     "yes_ask": 36,
-     "last": 35,
-     "volume": "403232.42",
-     "volume_24h": "348476.51",
-     "close_time": "2026-11-30T20:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28NAVYCHAR-NAVY",
-     "title": "Navy wins",
-     "kind": "winner",
-     "team": "Navy",
-     "yes_bid": 64,
-     "yes_ask": 65,
-     "last": 65,
-     "volume": "198815.44",
-     "volume_24h": "180238.91",
-     "close_time": "2026-11-30T20:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28NDSYR",
-   "title": "Notre Dame vs Syracuse",
-   "sub_title": "ND vs SYR (Nov 28)",
-   "occ": "2026-11-28T23:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28NDSYR-ND",
-     "title": "Notre Dame wins",
-     "kind": "winner",
-     "team": "Notre Dame",
-     "yes_bid": 99,
-     "yes_ask": 100,
-     "last": 99,
-     "volume": "600021.41",
-     "volume_24h": "574780.32",
-     "close_time": "2026-11-30T20:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28NDSYR-SYR",
-     "title": "Syracuse wins",
-     "kind": "winner",
-     "team": "Syracuse",
-     "yes_bid": 0,
-     "yes_ask": 1,
-     "last": 1,
-     "volume": "3015955.34",
-     "volume_24h": "2897215.25",
-     "close_time": "2026-11-30T20:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28OKLAMIZZ",
-   "title": "Oklahoma vs Missouri",
-   "sub_title": "OKLA vs MIZZ (Nov 28)",
-   "occ": "2026-11-28T23:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28OKLAMIZZ-MIZZ",
-     "title": "Missouri wins",
-     "kind": "winner",
-     "team": "Missouri",
-     "yes_bid": 50,
-     "yes_ask": 51,
-     "last": 51,
-     "volume": "145039.23",
-     "volume_24h": "123178.06",
-     "close_time": "2026-11-30T20:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28OKLAMIZZ-OKLA",
-     "title": "Oklahoma wins",
-     "kind": "winner",
-     "team": "Oklahoma",
-     "yes_bid": 49,
-     "yes_ask": 50,
-     "last": 50,
-     "volume": "171648.72",
-     "volume_24h": "122366.57",
-     "close_time": "2026-11-30T20:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28PITTCAL",
-   "title": "Pittsburgh vs California",
-   "sub_title": "PITT vs CAL (Nov 28)",
-   "occ": "2026-11-28T23:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28PITTCAL-CAL",
-     "title": "California wins",
-     "kind": "winner",
-     "team": "California",
-     "yes_bid": 23,
-     "yes_ask": 24,
-     "last": 24,
-     "volume": "4347.04",
-     "volume_24h": "3210.35",
-     "close_time": "2026-11-30T20:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28PITTCAL-PITT",
-     "title": "Pittsburgh wins",
-     "kind": "winner",
-     "team": "Pittsburgh",
-     "yes_bid": 76,
-     "yes_ask": 77,
-     "last": 77,
-     "volume": "2480.55",
-     "volume_24h": "1412.94",
-     "close_time": "2026-11-30T20:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28PSUMD",
-   "title": "Penn St. vs Maryland",
-   "sub_title": "PSU vs MD (Nov 28)",
-   "occ": "2026-11-28T23:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28PSUMD-MD",
-     "title": "Maryland wins",
-     "kind": "winner",
-     "team": "Maryland",
-     "yes_bid": 25,
-     "yes_ask": 26,
-     "last": 26,
-     "volume": "11772.93",
-     "volume_24h": "6729.00",
-     "close_time": "2026-11-30T20:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28PSUMD-PSU",
-     "title": "Penn St. wins",
-     "kind": "winner",
-     "team": "Penn St.",
-     "yes_bid": 74,
-     "yes_ask": 75,
-     "last": 75,
-     "volume": "24991.22",
-     "volume_24h": "22783.83",
-     "close_time": "2026-11-30T20:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28PURIND",
-   "title": "Purdue vs Indiana",
-   "sub_title": "PUR vs IND (Nov 28)",
-   "occ": "2026-11-28T23:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28PURIND-IND",
-     "title": "Indiana wins",
-     "kind": "winner",
-     "team": "Indiana",
-     "yes_bid": 94,
-     "yes_ask": 95,
-     "last": 95,
-     "volume": "17379.10",
-     "volume_24h": "9024.48",
-     "close_time": "2026-11-30T20:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28PURIND-PUR",
-     "title": "Purdue wins",
-     "kind": "winner",
-     "team": "Purdue",
-     "yes_bid": 5,
-     "yes_ask": 6,
-     "last": 6,
-     "volume": "65623.85",
-     "volume_24h": "40874.31",
-     "close_time": "2026-11-30T20:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28SCARCLEM",
-   "title": "South Carolina vs Clemson",
-   "sub_title": "SCAR vs CLEM (Nov 28)",
-   "occ": "2026-11-28T23:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28SCARCLEM-CLEM",
-     "title": "Clemson wins",
-     "kind": "winner",
-     "team": "Clemson",
-     "yes_bid": 29,
-     "yes_ask": 30,
-     "last": 30,
-     "volume": "246466.55",
-     "volume_24h": "183898.55",
-     "close_time": "2026-11-30T20:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28SCARCLEM-SCAR",
-     "title": "South Carolina wins",
-     "kind": "winner",
-     "team": "South Carolina",
-     "yes_bid": 70,
-     "yes_ask": 71,
-     "last": 71,
-     "volume": "81939.77",
-     "volume_24h": "58762.27",
-     "close_time": "2026-11-30T20:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28SMUSTAN",
-   "title": "SMU vs Stanford",
-   "sub_title": "SMU vs STAN (Nov 28)",
-   "occ": "2026-11-28T23:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28SMUSTAN-SMU",
-     "title": "SMU wins",
-     "kind": "winner",
-     "team": "SMU",
-     "yes_bid": 71,
-     "yes_ask": 72,
-     "last": 72,
-     "volume": "8835.05",
-     "volume_24h": "5702.60",
-     "close_time": "2026-11-30T20:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28SMUSTAN-STAN",
-     "title": "Stanford wins",
-     "kind": "winner",
-     "team": "Stanford",
-     "yes_bid": 28,
-     "yes_ask": 29,
-     "last": 29,
-     "volume": "37549.61",
-     "volume_24h": "29656.29",
-     "close_time": "2026-11-30T20:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28TROYARST",
-   "title": "Troy vs Arkansas St.",
-   "sub_title": "TROY vs ARST (Nov 28)",
-   "occ": "2026-11-28T23:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28TROYARST-ARST",
-     "title": "Arkansas St. wins",
-     "kind": "winner",
-     "team": "Arkansas St.",
-     "yes_bid": 61,
-     "yes_ask": 62,
-     "last": 62,
-     "volume": "2823.56",
-     "volume_24h": "2579.79",
-     "close_time": "2026-11-30T20:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28TROYARST-TROY",
-     "title": "Troy wins",
-     "kind": "winner",
-     "team": "Troy",
-     "yes_bid": 38,
-     "yes_ask": 39,
-     "last": 39,
-     "volume": "1486.82",
-     "volume_24h": "904.70",
-     "close_time": "2026-11-30T20:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28TULNUSF",
-   "title": "Tulane vs South Florida",
-   "sub_title": "TULN vs USF (Nov 28)",
-   "occ": "2026-11-28T23:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28TULNUSF-USF",
-     "title": "South Florida wins",
-     "kind": "winner",
-     "team": "South Florida",
-     "yes_bid": 71,
-     "yes_ask": 72,
-     "last": 72,
-     "volume": "6869.67",
-     "volume_24h": "6333.83",
-     "close_time": "2026-11-30T20:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28TULNUSF-TULN",
-     "title": "Tulane wins",
-     "kind": "winner",
-     "team": "Tulane",
-     "yes_bid": 28,
-     "yes_ask": 29,
-     "last": 29,
-     "volume": "9318.58",
-     "volume_24h": "8689.42",
-     "close_time": "2026-11-30T20:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28UABUNT",
-   "title": "UAB vs North Texas",
-   "sub_title": "UAB vs UNT (Nov 28)",
-   "occ": "2026-11-28T23:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28UABUNT-UNT",
-     "title": "North Texas wins",
-     "kind": "winner",
-     "team": "North Texas",
-     "yes_bid": 54,
-     "yes_ask": 55,
-     "last": 55,
-     "volume": "16816.46",
-     "volume_24h": "4850.97",
-     "close_time": "2026-11-30T20:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28UABUNT-UAB",
-     "title": "UAB wins",
-     "kind": "winner",
-     "team": "UAB",
-     "yes_bid": 45,
-     "yes_ask": 46,
-     "last": 46,
-     "volume": "25784.92",
-     "volume_24h": "8940.19",
-     "close_time": "2026-11-30T20:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28UCFCOLO",
-   "title": "UCF vs Colorado",
-   "sub_title": "UCF vs COLO (Nov 28)",
-   "occ": "2026-11-28T23:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28UCFCOLO-COLO",
-     "title": "Colorado wins",
-     "kind": "winner",
-     "team": "Colorado",
-     "yes_bid": 54,
-     "yes_ask": 55,
-     "last": 55,
-     "volume": "619651.31",
-     "volume_24h": "588787.67",
-     "close_time": "2026-11-30T20:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28UCFCOLO-UCF",
-     "title": "UCF wins",
-     "kind": "winner",
-     "team": "UCF",
-     "yes_bid": 46,
-     "yes_ask": 47,
-     "last": 47,
-     "volume": "93720.28",
-     "volume_24h": "65324.43",
-     "close_time": "2026-11-30T20:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28ULLGAST",
-   "title": "Louisiana vs Georgia St.",
-   "sub_title": "ULL vs GAST (Nov 28)",
-   "occ": "2026-11-28T23:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28ULLGAST-GAST",
-     "title": "Georgia St. wins",
-     "kind": "winner",
-     "team": "Georgia St.",
-     "yes_bid": 37,
-     "yes_ask": 38,
-     "last": 38,
-     "volume": "14866.82",
-     "volume_24h": "4014.53",
-     "close_time": "2026-11-30T20:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28ULLGAST-ULL",
-     "title": "Louisiana wins",
-     "kind": "winner",
-     "team": "Louisiana",
-     "yes_bid": 61,
-     "yes_ask": 62,
-     "last": 62,
-     "volume": "42823.14",
-     "volume_24h": "10054.34",
-     "close_time": "2026-11-30T20:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28UVAVT",
-   "title": "Virginia vs Virginia Tech",
-   "sub_title": "UVA vs VT (Nov 28)",
-   "occ": "2026-11-28T23:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28UVAVT-UVA",
-     "title": "Virginia wins",
-     "kind": "winner",
-     "team": "Virginia",
-     "yes_bid": 44,
-     "yes_ask": 45,
-     "last": 45,
-     "volume": "142990.14",
-     "volume_24h": "136929.26",
-     "close_time": "2026-11-30T20:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28UVAVT-VT",
-     "title": "Virginia Tech wins",
-     "kind": "winner",
-     "team": "Virginia Tech",
-     "yes_bid": 54,
-     "yes_ask": 55,
-     "last": 55,
-     "volume": "208228.14",
-     "volume_24h": "183196.16",
-     "close_time": "2026-11-30T20:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28WIUWEB",
-   "title": "Western Illinois vs Weber St.",
-   "sub_title": "WIU vs WEB (Nov 28)",
-   "occ": "2026-11-28T23:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28WIUWEB-WEB",
-     "title": "Weber St. wins",
-     "kind": "winner",
-     "team": "Weber St.",
-     "yes_bid": 58,
-     "yes_ask": 60,
-     "last": 59,
-     "volume": "1752.27",
-     "volume_24h": "1655.04",
-     "close_time": "2026-11-30T20:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28WIUWEB-WIU",
-     "title": "Western Illinois wins",
-     "kind": "winner",
-     "team": "Western Illinois",
-     "yes_bid": 41,
-     "yes_ask": 42,
-     "last": 42,
-     "volume": "14413.73",
-     "volume_24h": "13589.29",
-     "close_time": "2026-11-30T20:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28JVSTDEL",
-   "title": "Jacksonville St. vs Delaware",
-   "sub_title": "JVST vs DEL (Nov 28)",
-   "occ": "2026-11-28T23:30:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28JVSTDEL-DEL",
-     "title": "Delaware wins",
-     "kind": "winner",
-     "team": "Delaware",
-     "yes_bid": 57,
-     "yes_ask": 58,
-     "last": 58,
-     "volume": "8520.69",
-     "volume_24h": "3010.72",
-     "close_time": "2026-11-30T20:30:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28JVSTDEL-JVST",
+     "ticker": "KXNCAAFGAME-26DEC04JVSTLIB-JVST",
      "title": "Jacksonville St. wins",
      "kind": "winner",
      "team": "Jacksonville St.",
-     "yes_bid": 42,
-     "yes_ask": 43,
-     "last": 43,
-     "volume": "4076.12",
-     "volume_24h": "2417.06",
-     "close_time": "2026-11-30T20:30:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28USCUCLA",
-   "title": "USC vs UCLA",
-   "sub_title": "USC vs UCLA (Nov 28)",
-   "occ": "2026-11-28T23:30:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28USCUCLA-UCLA",
-     "title": "UCLA wins",
-     "kind": "winner",
-     "team": "UCLA",
-     "yes_bid": 37,
-     "yes_ask": 38,
-     "last": 38,
-     "volume": "1510085.97",
-     "volume_24h": "720166.60",
-     "close_time": "2026-11-30T20:30:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28USCUCLA-USC",
-     "title": "USC wins",
-     "kind": "winner",
-     "team": "USC",
-     "yes_bid": 63,
-     "yes_ask": 64,
-     "last": 64,
-     "volume": "325055.83",
-     "volume_24h": "172072.00",
-     "close_time": "2026-11-30T20:30:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28UTEPNIU",
-   "title": "UTEP vs Northern Illinois",
-   "sub_title": "UTEP vs NIU (Nov 28)",
-   "occ": "2026-11-28T23:30:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28UTEPNIU-NIU",
-     "title": "Northern Illinois wins",
-     "kind": "winner",
-     "team": "Northern Illinois",
-     "yes_bid": 65,
-     "yes_ask": 66,
-     "last": 66,
-     "volume": "39331.71",
-     "volume_24h": "8924.25",
-     "close_time": "2026-11-30T20:30:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28UTEPNIU-UTEP",
-     "title": "UTEP wins",
-     "kind": "winner",
-     "team": "UTEP",
-     "yes_bid": 34,
-     "yes_ask": 35,
-     "last": 35,
-     "volume": "42434.65",
-     "volume_24h": "11999.17",
-     "close_time": "2026-11-30T20:30:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28ILSTPEAY",
-   "title": "Illinois St. vs Austin Peay",
-   "sub_title": "ILST vs PEAY (Nov 28)",
-   "occ": "2026-11-29T00:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28ILSTPEAY-PEAY",
-     "title": "Austin Peay wins",
-     "kind": "winner",
-     "team": "Austin Peay",
-     "yes_bid": 59,
-     "yes_ask": 60,
-     "last": 60,
-     "volume": "14552.93",
-     "volume_24h": "14484.43",
-     "close_time": "2026-11-30T21:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28ILSTPEAY-ILST",
-     "title": "Illinois St. wins",
-     "kind": "winner",
-     "team": "Illinois St.",
-     "yes_bid": 40,
-     "yes_ask": 41,
-     "last": 41,
-     "volume": "8899.80",
-     "volume_24h": "8315.19",
-     "close_time": "2026-11-30T21:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28LIUNAU",
-   "title": "LIU vs Northern Arizona",
-   "sub_title": "LIU vs NAU (Nov 28)",
-   "occ": "2026-11-29T00:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28LIUNAU-LIU",
-     "title": "LIU wins",
-     "kind": "winner",
-     "team": "LIU",
-     "yes_bid": 4,
-     "yes_ask": 5,
-     "last": 5,
-     "volume": "40914.74",
-     "volume_24h": "34899.26",
-     "close_time": "2026-11-30T21:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28LIUNAU-NAU",
-     "title": "Northern Arizona wins",
-     "kind": "winner",
-     "team": "Northern Arizona",
-     "yes_bid": 95,
-     "yes_ask": 96,
-     "last": 96,
-     "volume": "1741.61",
-     "volume_24h": "888.89",
-     "close_time": "2026-11-30T21:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28BSUCSU",
-   "title": "Boise St. vs Colorado St.",
-   "sub_title": "BSU vs CSU (Nov 28)",
-   "occ": "2026-11-29T02:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28BSUCSU-BSU",
-     "title": "Boise St. wins",
-     "kind": "winner",
-     "team": "Boise St.",
-     "yes_bid": 92,
-     "yes_ask": 93,
-     "last": 93,
-     "volume": "11853.75",
-     "volume_24h": "2410.13",
-     "close_time": "2026-11-30T23:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28BSUCSU-CSU",
-     "title": "Colorado St. wins",
-     "kind": "winner",
-     "team": "Colorado St.",
-     "yes_bid": 7,
-     "yes_ask": 8,
-     "last": 8,
-     "volume": "25716.07",
-     "volume_24h": "21967.48",
-     "close_time": "2026-11-30T23:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28SDSUWSU",
-   "title": "San Diego St. vs Washington St.",
-   "sub_title": "SDSU vs WSU (Nov 28)",
-   "occ": "2026-11-29T02:30:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28SDSUWSU-SDSU",
-     "title": "San Diego St. wins",
-     "kind": "winner",
-     "team": "San Diego St.",
-     "yes_bid": 41,
-     "yes_ask": 42,
-     "last": 42,
-     "volume": "14913.65",
-     "volume_24h": "10042.91",
-     "close_time": "2026-11-30T23:30:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28SDSUWSU-WSU",
-     "title": "Washington St. wins",
-     "kind": "winner",
-     "team": "Washington St.",
-     "yes_bid": 58,
-     "yes_ask": 59,
-     "last": 59,
-     "volume": "30795.71",
-     "volume_24h": "23119.50",
-     "close_time": "2026-11-30T23:30:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28TENNVAN",
-   "title": "Tennessee vs Vanderbilt",
-   "sub_title": "TENN vs VAN (Nov 28)",
-   "occ": "2026-11-29T03:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28TENNVAN-TENN",
-     "title": "Tennessee wins",
-     "kind": "winner",
-     "team": "Tennessee",
-     "yes_bid": 83,
-     "yes_ask": 84,
-     "last": 84,
-     "volume": "344114.86",
-     "volume_24h": "287809.40",
-     "close_time": "2026-12-01T00:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28TENNVAN-VAN",
-     "title": "Vanderbilt wins",
-     "kind": "winner",
-     "team": "Vanderbilt",
      "yes_bid": 16,
-     "yes_ask": 17,
-     "last": 17,
-     "volume": "108072.58",
-     "volume_24h": "86649.65",
-     "close_time": "2026-12-01T00:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28AUBALA",
-   "title": "Auburn vs Alabama",
-   "sub_title": "AUB vs ALA (Nov 28)",
-   "occ": "2026-11-29T03:30:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28AUBALA-ALA",
-     "title": "Alabama wins",
-     "kind": "winner",
-     "team": "Alabama",
-     "yes_bid": 84,
-     "yes_ask": 85,
-     "last": 85,
-     "volume": "149635.90",
-     "volume_24h": "87315.60",
-     "close_time": "2026-12-01T00:30:00Z"
+     "yes_ask": 19,
+     "last": 19,
+     "volume": "481.58",
+     "volume_24h": "481.58",
+     "close_time": "2026-12-06T23:00:00Z"
     },
     {
-     "ticker": "KXNCAAFGAME-26NOV28AUBALA-AUB",
-     "title": "Auburn wins",
+     "ticker": "KXNCAAFGAME-26DEC04JVSTLIB-LIB",
+     "title": "Liberty wins",
      "kind": "winner",
-     "team": "Auburn",
-     "yes_bid": 15,
-     "yes_ask": 16,
-     "last": 16,
-     "volume": "997377.42",
-     "volume_24h": "556410.19",
-     "close_time": "2026-12-01T00:30:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28WASHORE",
-   "title": "Washington vs Oregon",
-   "sub_title": "WASH vs ORE (Nov 28)",
-   "occ": "2026-11-29T03:30:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28WASHORE-ORE",
-     "title": "Oregon wins",
-     "kind": "winner",
-     "team": "Oregon",
-     "yes_bid": 82,
-     "yes_ask": 83,
-     "last": 83,
-     "volume": "59357.95",
-     "volume_24h": "48411.43",
-     "close_time": "2026-12-01T00:30:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28WASHORE-WASH",
-     "title": "Washington wins",
-     "kind": "winner",
-     "team": "Washington",
-     "yes_bid": 17,
-     "yes_ask": 18,
-     "last": 18,
-     "volume": "161295.56",
-     "volume_24h": "126538.70",
-     "close_time": "2026-12-01T00:30:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28IWMONT",
-   "title": "Incarnate Word vs Montana",
-   "sub_title": "IW vs MONT (Nov 28)",
-   "occ": "2026-11-29T04:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28IWMONT-IW",
-     "title": "Incarnate Word wins",
-     "kind": "winner",
-     "team": "Incarnate Word",
-     "yes_bid": 29,
-     "yes_ask": 30,
-     "last": 30,
-     "volume": "11004.65",
-     "volume_24h": "8727.25",
-     "close_time": "2026-12-01T01:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28IWMONT-MONT",
-     "title": "Montana wins",
-     "kind": "winner",
-     "team": "Montana",
-     "yes_bid": 70,
-     "yes_ask": 71,
-     "last": 71,
-     "volume": "2982.80",
-     "volume_24h": "2415.73",
-     "close_time": "2026-12-01T01:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28ASUARIZ",
-   "title": "Arizona St. vs Arizona",
-   "sub_title": "ASU vs ARIZ (Nov 28)",
-   "occ": "2026-11-29T05:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28ASUARIZ-ARIZ",
-     "title": "Arizona wins",
-     "kind": "winner",
-     "team": "Arizona",
-     "yes_bid": 74,
-     "yes_ask": 75,
-     "last": 75,
-     "volume": "175049.14",
-     "volume_24h": "164734.17",
-     "close_time": "2026-12-01T02:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28ASUARIZ-ASU",
-     "title": "Arizona St. wins",
-     "kind": "winner",
-     "team": "Arizona St.",
-     "yes_bid": 25,
-     "yes_ask": 26,
-     "last": 26,
-     "volume": "99282.30",
-     "volume_24h": "86115.27",
-     "close_time": "2026-12-01T02:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28NEVUNLV",
-   "title": "Nevada vs UNLV",
-   "sub_title": "NEV vs UNLV (Nov 28)",
-   "occ": "2026-11-29T05:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28NEVUNLV-NEV",
-     "title": "Nevada wins",
-     "kind": "winner",
-     "team": "Nevada",
-     "yes_bid": 36,
-     "yes_ask": 37,
-     "last": 37,
-     "volume": "1444.93",
-     "volume_24h": "1202.30",
-     "close_time": "2026-12-01T02:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28NEVUNLV-UNLV",
-     "title": "UNLV wins",
-     "kind": "winner",
-     "team": "UNLV",
-     "yes_bid": 64,
-     "yes_ask": 65,
-     "last": 65,
-     "volume": "6120.67",
-     "volume_24h": "5565.27",
-     "close_time": "2026-12-01T02:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28TXSTUSU",
-   "title": "Texas St. vs Utah St.",
-   "sub_title": "TXST vs USU (Nov 28)",
-   "occ": "2026-11-29T05:30:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28TXSTUSU-TXST",
-     "title": "Texas St. wins",
-     "kind": "winner",
-     "team": "Texas St.",
-     "yes_bid": 72,
-     "yes_ask": 73,
-     "last": 73,
-     "volume": "2438.97",
-     "volume_24h": "1855.45",
-     "close_time": "2026-12-01T02:30:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28TXSTUSU-USU",
-     "title": "Utah St. wins",
-     "kind": "winner",
-     "team": "Utah St.",
-     "yes_bid": 27,
-     "yes_ask": 28,
-     "last": 28,
-     "volume": "3710.00",
-     "volume_24h": "2409.08",
-     "close_time": "2026-12-01T02:30:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28ORSTFRES",
-   "title": "Oregon St. vs Fresno St.",
-   "sub_title": "ORST vs FRES (Nov 28)",
-   "occ": "2026-11-29T06:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28ORSTFRES-FRES",
-     "title": "Fresno St. wins",
-     "kind": "winner",
-     "team": "Fresno St.",
-     "yes_bid": 54,
-     "yes_ask": 55,
-     "last": 55,
-     "volume": "28538.45",
-     "volume_24h": "27193.75",
-     "close_time": "2026-12-01T03:00:00Z"
-    },
-    {
-     "ticker": "KXNCAAFGAME-26NOV28ORSTFRES-ORST",
-     "title": "Oregon St. wins",
-     "kind": "winner",
-     "team": "Oregon St.",
-     "yes_bid": 45,
-     "yes_ask": 46,
-     "last": 46,
-     "volume": "9423.49",
-     "volume_24h": "6107.77",
-     "close_time": "2026-12-01T03:00:00Z"
-    }
-   ]
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28SACHAW",
-   "title": "Sacramento St. vs Hawai'i",
-   "sub_title": "SAC vs HAW (Nov 28)",
-   "occ": "2026-11-29T07:00:00Z",
-   "markets": [
-    {
-     "ticker": "KXNCAAFGAME-26NOV28SACHAW-HAW",
-     "title": "Hawai'i wins",
-     "kind": "winner",
-     "team": "Hawai'i",
-     "yes_bid": 83,
+     "team": "Liberty",
+     "yes_bid": 81,
      "yes_ask": 84,
      "last": 84,
-     "volume": "3224.35",
-     "volume_24h": "1795.72",
-     "close_time": "2026-12-01T04:00:00Z"
+     "volume": "263.41",
+     "volume_24h": "263.41",
+     "close_time": "2026-12-06T23:00:00Z"
+    }
+   ]
+  },
+  {
+   "event_ticker": "KXNCAAFGAME-26DEC04LTGASO",
+   "title": "Sun Belt Championship: Louisiana Tech vs Georgia Southern",
+   "sub_title": "LT vs GASO (Dec 4)",
+   "occ": "2026-12-05T03:00:00Z",
+   "markets": [
+    {
+     "ticker": "KXNCAAFGAME-26DEC04LTGASO-GASO",
+     "title": "Georgia Southern wins",
+     "kind": "winner",
+     "team": "Georgia Southern",
+     "yes_bid": 60,
+     "yes_ask": 61,
+     "last": 61,
+     "volume": "4059.02",
+     "volume_24h": "4059.02",
+     "close_time": "2026-12-07T00:00:00Z"
     },
     {
-     "ticker": "KXNCAAFGAME-26NOV28SACHAW-SAC",
-     "title": "Sacramento St. wins",
+     "ticker": "KXNCAAFGAME-26DEC04LTGASO-LT",
+     "title": "Louisiana Tech wins",
      "kind": "winner",
-     "team": "Sacramento St.",
-     "yes_bid": 17,
-     "yes_ask": 18,
-     "last": 18,
-     "volume": "11510.50",
-     "volume_24h": "7119.01",
-     "close_time": "2026-12-01T04:00:00Z"
+     "team": "Louisiana Tech",
+     "yes_bid": 39,
+     "yes_ask": 40,
+     "last": 41,
+     "volume": "6810.69",
+     "volume_24h": "6810.69",
+     "close_time": "2026-12-07T00:00:00Z"
     }
    ]
   },
@@ -1999,10 +79,10 @@
      "kind": "winner",
      "team": "Boise St.",
      "yes_bid": 86,
-     "yes_ask": 88,
-     "last": 88,
-     "volume": "932.56",
-     "volume_24h": "229.97",
+     "yes_ask": 87,
+     "last": 87,
+     "volume": "8058.11",
+     "volume_24h": "7125.55",
      "close_time": "2026-12-07T01:00:00Z"
     },
     {
@@ -2010,11 +90,11 @@
      "title": "San Diego St. wins",
      "kind": "winner",
      "team": "San Diego St.",
-     "yes_bid": 11,
-     "yes_ask": 15,
-     "last": 15,
-     "volume": "2824.47",
-     "volume_24h": "1192.53",
+     "yes_bid": 13,
+     "yes_ask": 14,
+     "last": 14,
+     "volume": "9952.10",
+     "volume_24h": "7157.04",
      "close_time": "2026-12-07T01:00:00Z"
     }
    ]
@@ -2032,9 +112,9 @@
      "team": "Texas Tech",
      "yes_bid": 42,
      "yes_ask": 44,
-     "last": 43,
-     "volume": "72488.86",
-     "volume_24h": "15140.76",
+     "last": 44,
+     "volume": "94545.09",
+     "volume_24h": "22103.17",
      "close_time": "2026-12-07T01:00:00Z"
     },
     {
@@ -2042,18 +122,50 @@
      "title": "Utah wins",
      "kind": "winner",
      "team": "Utah",
-     "yes_bid": 58,
-     "yes_ask": 59,
-     "last": 59,
-     "volume": "24065.09",
-     "volume_24h": "15128.35",
+     "yes_bid": 57,
+     "yes_ask": 58,
+     "last": 58,
+     "volume": "66229.18",
+     "volume_24h": "42173.76",
      "close_time": "2026-12-07T01:00:00Z"
     }
    ]
   },
   {
+   "event_ticker": "KXNCAAFGAME-26DEC05TNTCYSU",
+   "title": "Tennessee Tech vs Youngstown St.",
+   "sub_title": "TNTC vs YSU (Dec 5)",
+   "occ": "2026-12-05T20:00:00Z",
+   "markets": [
+    {
+     "ticker": "KXNCAAFGAME-26DEC05TNTCYSU-TNTC",
+     "title": "Tennessee Tech wins",
+     "kind": "winner",
+     "team": "Tennessee Tech",
+     "yes_bid": 24,
+     "yes_ask": 28,
+     "last": 28,
+     "volume": "594.27",
+     "volume_24h": "594.27",
+     "close_time": "2026-12-07T17:00:00Z"
+    },
+    {
+     "ticker": "KXNCAAFGAME-26DEC05TNTCYSU-YSU",
+     "title": "Youngstown St. wins",
+     "kind": "winner",
+     "team": "Youngstown St.",
+     "yes_bid": 72,
+     "yes_ask": 76,
+     "last": 72,
+     "volume": "201.83",
+     "volume_24h": "201.83",
+     "close_time": "2026-12-07T17:00:00Z"
+    }
+   ]
+  },
+  {
    "event_ticker": "KXNCAAFGAME-26DEC05TOLBUFF",
-   "title": "Toledo vs Buffalo",
+   "title": "MAC Championship: Toledo vs Buffalo",
    "sub_title": "TOL vs BUFF (Dec 5)",
    "occ": "2026-12-05T20:00:00Z",
    "markets": [
@@ -2062,11 +174,11 @@
      "title": "Buffalo wins",
      "kind": "winner",
      "team": "Buffalo",
-     "yes_bid": 29,
-     "yes_ask": 32,
-     "last": 32,
-     "volume": "174.87",
-     "volume_24h": "174.87",
+     "yes_bid": 28,
+     "yes_ask": 29,
+     "last": 29,
+     "volume": "1026.71",
+     "volume_24h": "851.84",
      "close_time": "2026-12-07T17:00:00Z"
     },
     {
@@ -2074,11 +186,43 @@
      "title": "Toledo wins",
      "kind": "winner",
      "team": "Toledo",
-     "yes_bid": 68,
-     "yes_ask": 72,
-     "last": 72,
-     "volume": "39.94",
-     "volume_24h": "39.94",
+     "yes_bid": 72,
+     "yes_ask": 73,
+     "last": 73,
+     "volume": "660.74",
+     "volume_24h": "620.80",
+     "close_time": "2026-12-07T17:00:00Z"
+    }
+   ]
+  },
+  {
+   "event_ticker": "KXNCAAFGAME-26DEC05UNDMER",
+   "title": "North Dakota vs Mercer",
+   "sub_title": "UND vs MER (Dec 5)",
+   "occ": "2026-12-05T20:00:00Z",
+   "markets": [
+    {
+     "ticker": "KXNCAAFGAME-26DEC05UNDMER-MER",
+     "title": "Mercer wins",
+     "kind": "winner",
+     "team": "Mercer",
+     "yes_bid": 20,
+     "yes_ask": 27,
+     "last": 27,
+     "volume": "557.63",
+     "volume_24h": "557.63",
+     "close_time": "2026-12-07T17:00:00Z"
+    },
+    {
+     "ticker": "KXNCAAFGAME-26DEC05UNDMER-UND",
+     "title": "North Dakota wins",
+     "kind": "winner",
+     "team": "North Dakota",
+     "yes_bid": 74,
+     "yes_ask": 81,
+     "last": 75,
+     "volume": "773.69",
+     "volume_24h": "773.69",
      "close_time": "2026-12-07T17:00:00Z"
     }
    ]
@@ -2096,9 +240,9 @@
      "team": "Miami (FL)",
      "yes_bid": 58,
      "yes_ask": 59,
-     "last": 59,
-     "volume": "10960.12",
-     "volume_24h": "5193.66",
+     "last": 58,
+     "volume": "28443.20",
+     "volume_24h": "17181.56",
      "close_time": "2026-12-07T17:00:00Z"
     },
     {
@@ -2107,10 +251,10 @@
      "kind": "winner",
      "team": "Wake Forest",
      "yes_bid": 41,
-     "yes_ask": 43,
-     "last": 43,
-     "volume": "10220.67",
-     "volume_24h": "2050.22",
+     "yes_ask": 42,
+     "last": 42,
+     "volume": "27636.59",
+     "volume_24h": "17386.19",
      "close_time": "2026-12-07T17:00:00Z"
     }
    ]
@@ -2126,11 +270,11 @@
      "title": "Alabama A&M wins",
      "kind": "winner",
      "team": "Alabama A&M",
-     "yes_bid": 33,
+     "yes_bid": 47,
      "yes_ask": 50,
-     "last": 52,
-     "volume": "361.78",
-     "volume_24h": "262.63",
+     "last": 50,
+     "volume": "1218.21",
+     "volume_24h": "856.43",
      "close_time": "2026-12-07T19:00:00Z"
     },
     {
@@ -2138,18 +282,178 @@
      "title": "Prairie View A&M wins",
      "kind": "winner",
      "team": "Prairie View A&M",
-     "yes_bid": 48,
-     "yes_ask": 72,
-     "last": 71,
-     "volume": "264.15",
-     "volume_24h": "34.65",
+     "yes_bid": 51,
+     "yes_ask": 53,
+     "last": 53,
+     "volume": "537.43",
+     "volume_24h": "273.28",
      "close_time": "2026-12-07T19:00:00Z"
     }
    ]
   },
   {
+   "event_ticker": "KXNCAAFGAME-26DEC05LEHSFA",
+   "title": "Lehigh vs Stephen F. Austin",
+   "sub_title": "LEH vs SFA (Dec 5)",
+   "occ": "2026-12-05T22:00:00Z",
+   "markets": [
+    {
+     "ticker": "KXNCAAFGAME-26DEC05LEHSFA-LEH",
+     "title": "Lehigh wins",
+     "kind": "winner",
+     "team": "Lehigh",
+     "yes_bid": 17,
+     "yes_ask": 18,
+     "last": 18,
+     "volume": "424.29",
+     "volume_24h": "424.29",
+     "close_time": "2026-12-07T19:00:00Z"
+    },
+    {
+     "ticker": "KXNCAAFGAME-26DEC05LEHSFA-SFA",
+     "title": "Stephen F. Austin wins",
+     "kind": "winner",
+     "team": "Stephen F. Austin",
+     "yes_bid": 83,
+     "yes_ask": 86,
+     "last": 87,
+     "volume": "128.32",
+     "volume_24h": "128.32",
+     "close_time": "2026-12-07T19:00:00Z"
+    }
+   ]
+  },
+  {
+   "event_ticker": "KXNCAAFGAME-26DEC05PEAYLAM",
+   "title": "Austin Peay vs Lamar",
+   "sub_title": "PEAY vs LAM (Dec 5)",
+   "occ": "2026-12-05T22:00:00Z",
+   "markets": [
+    {
+     "ticker": "KXNCAAFGAME-26DEC05PEAYLAM-PEAY",
+     "title": "Austin Peay wins",
+     "kind": "winner",
+     "team": "Austin Peay",
+     "yes_bid": 40,
+     "yes_ask": 51,
+     "last": 0,
+     "volume": "0.00",
+     "volume_24h": "0.00",
+     "close_time": "2026-12-07T19:00:00Z"
+    },
+    {
+     "ticker": "KXNCAAFGAME-26DEC05PEAYLAM-LAM",
+     "title": "Lamar wins",
+     "kind": "winner",
+     "team": "Lamar",
+     "yes_bid": 52,
+     "yes_ask": 57,
+     "last": 59,
+     "volume": "85.93",
+     "volume_24h": "85.93",
+     "close_time": "2026-12-07T19:00:00Z"
+    }
+   ]
+  },
+  {
+   "event_ticker": "KXNCAAFGAME-26DEC05HARVMTST",
+   "title": "Harvard vs Montana St.",
+   "sub_title": "HARV vs MTST (Dec 5)",
+   "occ": "2026-12-05T23:00:00Z",
+   "markets": [
+    {
+     "ticker": "KXNCAAFGAME-26DEC05HARVMTST-HARV",
+     "title": "Harvard wins",
+     "kind": "winner",
+     "team": "Harvard",
+     "yes_bid": 11,
+     "yes_ask": 13,
+     "last": 13,
+     "volume": "363.65",
+     "volume_24h": "351.95",
+     "close_time": "2026-12-07T20:00:00Z"
+    },
+    {
+     "ticker": "KXNCAAFGAME-26DEC05HARVMTST-MTST",
+     "title": "Montana St. wins",
+     "kind": "winner",
+     "team": "Montana St.",
+     "yes_bid": 86,
+     "yes_ask": 88,
+     "last": 89,
+     "volume": "345.72",
+     "volume_24h": "345.72",
+     "close_time": "2026-12-07T20:00:00Z"
+    }
+   ]
+  },
+  {
+   "event_ticker": "KXNCAAFGAME-26DEC05WEBSDST",
+   "title": "Weber St. vs South Dakota St.",
+   "sub_title": "WEB vs SDST (Dec 5)",
+   "occ": "2026-12-05T23:00:00Z",
+   "markets": [
+    {
+     "ticker": "KXNCAAFGAME-26DEC05WEBSDST-SDST",
+     "title": "South Dakota St. wins",
+     "kind": "winner",
+     "team": "South Dakota St.",
+     "yes_bid": 86,
+     "yes_ask": 91,
+     "last": 86,
+     "volume": "52.29",
+     "volume_24h": "52.29",
+     "close_time": "2026-12-07T20:00:00Z"
+    },
+    {
+     "ticker": "KXNCAAFGAME-26DEC05WEBSDST-WEB",
+     "title": "Weber St. wins",
+     "kind": "winner",
+     "team": "Weber St.",
+     "yes_bid": 8,
+     "yes_ask": 12,
+     "last": 13,
+     "volume": "214.40",
+     "volume_24h": "214.40",
+     "close_time": "2026-12-07T20:00:00Z"
+    }
+   ]
+  },
+  {
+   "event_ticker": "KXNCAAFGAME-26DEC05MONTTARL",
+   "title": "Montana vs Tarleton St.",
+   "sub_title": "MONT vs TARL (Dec 5)",
+   "occ": "2026-12-06T00:00:00Z",
+   "markets": [
+    {
+     "ticker": "KXNCAAFGAME-26DEC05MONTTARL-MONT",
+     "title": "Montana wins",
+     "kind": "winner",
+     "team": "Montana",
+     "yes_bid": 33,
+     "yes_ask": 35,
+     "last": 35,
+     "volume": "332.37",
+     "volume_24h": "332.37",
+     "close_time": "2026-12-07T21:00:00Z"
+    },
+    {
+     "ticker": "KXNCAAFGAME-26DEC05MONTTARL-TARL",
+     "title": "Tarleton St. wins",
+     "kind": "winner",
+     "team": "Tarleton St.",
+     "yes_bid": 66,
+     "yes_ask": 71,
+     "last": 64,
+     "volume": "263.64",
+     "volume_24h": "263.64",
+     "close_time": "2026-12-07T21:00:00Z"
+    }
+   ]
+  },
+  {
    "event_ticker": "KXNCAAFGAME-26DEC05TEXUGA",
-   "title": "Texas vs Georgia",
+   "title": "SEC Championship: Texas vs Georgia",
    "sub_title": "TEX vs UGA (Dec 5)",
    "occ": "2026-12-06T00:00:00Z",
    "markets": [
@@ -2158,11 +462,11 @@
      "title": "Georgia wins",
      "kind": "winner",
      "team": "Georgia",
-     "yes_bid": 69,
-     "yes_ask": 72,
-     "last": 72,
-     "volume": "4596.29",
-     "volume_24h": "4555.43",
+     "yes_bid": 74,
+     "yes_ask": 76,
+     "last": 76,
+     "volume": "100286.70",
+     "volume_24h": "95739.19",
      "close_time": "2026-12-07T21:00:00Z"
     },
     {
@@ -2170,497 +474,202 @@
      "title": "Texas wins",
      "kind": "winner",
      "team": "Texas",
-     "yes_bid": 29,
-     "yes_ask": 30,
-     "last": 30,
-     "volume": "19989.81",
-     "volume_24h": "19431.54",
+     "yes_bid": 25,
+     "yes_ask": 26,
+     "last": 26,
+     "volume": "102078.45",
+     "volume_24h": "80119.52",
      "close_time": "2026-12-07T21:00:00Z"
+    }
+   ]
+  },
+  {
+   "event_ticker": "KXNCAAFGAME-26DEC05INDUCLA",
+   "title": "Big Ten Championship: Indiana vs UCLA",
+   "sub_title": "IND vs UCLA (Dec 5)",
+   "occ": "2026-12-06T04:00:00Z",
+   "markets": [
+    {
+     "ticker": "KXNCAAFGAME-26DEC05INDUCLA-IND",
+     "title": "Indiana wins",
+     "kind": "winner",
+     "team": "Indiana",
+     "yes_bid": 83,
+     "yes_ask": 85,
+     "last": 85,
+     "volume": "3094.29",
+     "volume_24h": "3089.64",
+     "close_time": "2026-12-08T01:00:00Z"
+    },
+    {
+     "ticker": "KXNCAAFGAME-26DEC05INDUCLA-UCLA",
+     "title": "UCLA wins",
+     "kind": "winner",
+     "team": "UCLA",
+     "yes_bid": 16,
+     "yes_ask": 17,
+     "last": 17,
+     "volume": "7558.98",
+     "volume_24h": "6790.24",
+     "close_time": "2026-12-08T01:00:00Z"
+    }
+   ]
+  },
+  {
+   "event_ticker": "KXNCAAFGAME-26DEC05UNTUTSA",
+   "title": "American Conference Championship: North Texas vs UTSA",
+   "sub_title": "UNT vs UTSA (Dec 5)",
+   "occ": "2026-12-06T04:00:00Z",
+   "markets": [
+    {
+     "ticker": "KXNCAAFGAME-26DEC05UNTUTSA-UNT",
+     "title": "North Texas wins",
+     "kind": "winner",
+     "team": "North Texas",
+     "yes_bid": 26,
+     "yes_ask": 28,
+     "last": 28,
+     "volume": "507.12",
+     "volume_24h": "500.32",
+     "close_time": "2026-12-08T01:00:00Z"
+    },
+    {
+     "ticker": "KXNCAAFGAME-26DEC05UNTUTSA-UTSA",
+     "title": "UTSA wins",
+     "kind": "winner",
+     "team": "UTSA",
+     "yes_bid": 72,
+     "yes_ask": 74,
+     "last": 74,
+     "volume": "118.56",
+     "volume_24h": "118.56",
+     "close_time": "2026-12-08T01:00:00Z"
+    }
+   ]
+  },
+  {
+   "event_ticker": "KXNCAAFGAME-26DEC05NAUSDAK",
+   "title": "Northern Arizona vs South Dakota",
+   "sub_title": "NAU vs SDAK (Dec 5)",
+   "occ": "2026-12-06T06:00:00Z",
+   "markets": [
+    {
+     "ticker": "KXNCAAFGAME-26DEC05NAUSDAK-NAU",
+     "title": "Northern Arizona wins",
+     "kind": "winner",
+     "team": "Northern Arizona",
+     "yes_bid": 27,
+     "yes_ask": 33,
+     "last": 34,
+     "volume": "195.77",
+     "volume_24h": "195.77",
+     "close_time": "2026-12-08T03:00:00Z"
+    },
+    {
+     "ticker": "KXNCAAFGAME-26DEC05NAUSDAK-SDAK",
+     "title": "South Dakota wins",
+     "kind": "winner",
+     "team": "South Dakota",
+     "yes_bid": 70,
+     "yes_ask": 77,
+     "last": 72,
+     "volume": "174.92",
+     "volume_24h": "174.92",
+     "close_time": "2026-12-08T03:00:00Z"
+    }
+   ]
+  },
+  {
+   "event_ticker": "KXNCAAFGAME-26DEC12NAVYARMY",
+   "title": "Navy vs Army",
+   "sub_title": "NAVY vs ARMY (Dec 12)",
+   "occ": "2026-12-12T23:00:00Z",
+   "markets": [
+    {
+     "ticker": "KXNCAAFGAME-26DEC12NAVYARMY-ARMY",
+     "title": "Army wins",
+     "kind": "winner",
+     "team": "Army",
+     "yes_bid": 50,
+     "yes_ask": 52,
+     "last": 52,
+     "volume": "966.02",
+     "volume_24h": "966.02",
+     "close_time": "2026-12-14T20:00:00Z"
+    },
+    {
+     "ticker": "KXNCAAFGAME-26DEC12NAVYARMY-NAVY",
+     "title": "Navy wins",
+     "kind": "winner",
+     "team": "Navy",
+     "yes_bid": 48,
+     "yes_ask": 49,
+     "last": 49,
+     "volume": "330.45",
+     "volume_24h": "330.45",
+     "close_time": "2026-12-14T20:00:00Z"
     }
    ]
   }
  ],
- "prev_at": "2026-11-27T18:51:06Z",
+ "prev_at": "2026-11-28T18:50:32Z",
  "moves": [
   {
-   "event_ticker": "KXNCAAFGAME-26NOV28ALBYLEH",
-   "team": "Lehigh",
-   "delta": -34,
-   "prev": 69,
-   "now": 35
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28ALBYLEH",
-   "team": "University at Albany",
-   "delta": 35,
-   "prev": 31,
-   "now": 66
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28CMUBALL",
-   "team": "Ball St.",
-   "delta": 11,
-   "prev": 39,
-   "now": 50
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28CMUBALL",
-   "team": "Central Michigan",
-   "delta": -11,
-   "prev": 62,
-   "now": 51
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28HARVMONM",
-   "team": "Harvard",
-   "delta": -30,
-   "prev": 63,
-   "now": 33
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28HARVMONM",
-   "team": "Monmouth",
-   "delta": 30,
-   "prev": 38,
-   "now": 68
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28MASSBGSU",
-   "team": "Bowling Green",
-   "delta": 2,
-   "prev": 58,
-   "now": 60
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28MICHOSU",
-   "team": "Michigan",
-   "delta": -21,
-   "prev": 23,
-   "now": 2
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28MICHOSU",
-   "team": "Ohio St.",
-   "delta": 21,
-   "prev": 78,
-   "now": 99
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28NCSTUNC",
-   "team": "NC St.",
-   "delta": -27,
-   "prev": 34,
-   "now": 7
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28NCSTUNC",
-   "team": "North Carolina",
-   "delta": 26,
-   "prev": 67,
-   "now": 93
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28ILLNW",
-   "team": "Illinois",
-   "delta": -28,
-   "prev": 44,
-   "now": 16
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28ILLNW",
-   "team": "Northwestern",
-   "delta": 28,
-   "prev": 57,
-   "now": 85
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28IDSTUND",
-   "team": "Idaho St.",
-   "delta": 21,
-   "prev": 22,
-   "now": 43
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28IDSTUND",
-   "team": "North Dakota",
-   "delta": -20,
-   "prev": 79,
-   "now": 59
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28KENNWKU",
-   "team": "Kennesaw St.",
-   "delta": 8,
-   "prev": 61,
-   "now": 69
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28KENNWKU",
-   "team": "Western Kentucky",
-   "delta": -10,
-   "prev": 41,
-   "now": 31
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28USMODU",
-   "team": "Old Dominion",
-   "delta": -14,
-   "prev": 67,
-   "now": 53
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28USMODU",
-   "team": "Southern Miss",
-   "delta": 14,
-   "prev": 34,
-   "now": 48
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28DAYTNTC",
-   "team": "Dayton",
-   "delta": 2,
-   "prev": 8,
-   "now": 10
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28DAYTNTC",
-   "team": "Tennessee Tech",
-   "delta": -3,
-   "prev": 94,
-   "now": 91
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28ARMYRICE",
-   "team": "Army",
-   "delta": -2,
-   "prev": 65,
-   "now": 63
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28BAYHOU",
-   "team": "Houston",
-   "delta": -3,
-   "prev": 62,
-   "now": 59
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28CINBYU",
-   "team": "BYU",
-   "delta": 2,
-   "prev": 86,
-   "now": 88
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28CINBYU",
-   "team": "Cincinnati",
-   "delta": -2,
-   "prev": 15,
-   "now": 13
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28FAUECU",
-   "team": "East Carolina",
-   "delta": -22,
-   "prev": 52,
-   "now": 30
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28FAUECU",
-   "team": "Florida Atlantic",
-   "delta": 24,
-   "prev": 48,
-   "now": 72
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28KSUISU",
-   "team": "Iowa St.",
-   "delta": 5,
-   "prev": 64,
-   "now": 69
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28KSUISU",
-   "team": "Kansas St.",
-   "delta": -5,
-   "prev": 37,
-   "now": 32
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28LOUUK",
-   "team": "Kentucky",
-   "delta": 16,
-   "prev": 44,
-   "now": 60
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28LOUUK",
-   "team": "Louisville",
-   "delta": -16,
-   "prev": 57,
-   "now": 41
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28LSUARK",
-   "team": "Arkansas",
-   "delta": -8,
-   "prev": 16,
-   "now": 8
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28LSUARK",
-   "team": "LSU",
-   "delta": 8,
-   "prev": 85,
-   "now": 93
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28LTGASO",
-   "team": "Georgia Southern",
-   "delta": 41,
-   "prev": 54,
-   "now": 95
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28LTGASO",
-   "team": "Louisiana Tech",
-   "delta": -41,
-   "prev": 47,
-   "now": 6
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28MRSHULM",
-   "team": "Louisiana-Monroe",
-   "delta": 4,
-   "prev": 33,
-   "now": 37
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28MRSHULM",
-   "team": "Marshall",
-   "delta": -3,
-   "prev": 67,
-   "now": 64
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28MSURUTG",
-   "team": "Rutgers",
-   "delta": 2,
-   "prev": 44,
-   "now": 46
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28NAVYCHAR",
-   "team": "Charlotte",
-   "delta": 22,
-   "prev": 14,
-   "now": 36
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28NAVYCHAR",
-   "team": "Navy",
-   "delta": -22,
-   "prev": 87,
-   "now": 65
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28OKLAMIZZ",
-   "team": "Missouri",
-   "delta": -3,
-   "prev": 54,
-   "now": 51
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28OKLAMIZZ",
-   "team": "Oklahoma",
-   "delta": 3,
-   "prev": 47,
-   "now": 50
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28PSUMD",
-   "team": "Maryland",
-   "delta": -2,
-   "prev": 28,
-   "now": 26
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28PSUMD",
-   "team": "Penn St.",
-   "delta": 3,
-   "prev": 72,
-   "now": 75
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28SCARCLEM",
-   "team": "Clemson",
-   "delta": -2,
-   "prev": 32,
-   "now": 30
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28SCARCLEM",
-   "team": "South Carolina",
-   "delta": 3,
-   "prev": 68,
-   "now": 71
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28TULNUSF",
-   "team": "South Florida",
-   "delta": 3,
-   "prev": 69,
-   "now": 72
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28TULNUSF",
-   "team": "Tulane",
+   "event_ticker": "KXNCAAFGAME-26DEC05TOLBUFF",
+   "team": "Buffalo",
    "delta": -2,
    "prev": 31,
    "now": 29
   },
   {
-   "event_ticker": "KXNCAAFGAME-26NOV28UABUNT",
-   "team": "North Texas",
-   "delta": -2,
-   "prev": 57,
-   "now": 55
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28UABUNT",
-   "team": "UAB",
-   "delta": 2,
-   "prev": 44,
-   "now": 46
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28UCFCOLO",
-   "team": "Colorado",
-   "delta": 2,
-   "prev": 53,
-   "now": 55
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28ULLGAST",
-   "team": "Georgia St.",
-   "delta": 2,
-   "prev": 36,
-   "now": 38
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28ULLGAST",
-   "team": "Louisiana",
-   "delta": -2,
-   "prev": 64,
-   "now": 62
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28UVAVT",
-   "team": "Virginia Tech",
-   "delta": -2,
-   "prev": 57,
-   "now": 55
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28WIUWEB",
-   "team": "Weber St.",
-   "delta": 2,
-   "prev": 57,
-   "now": 59
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28USCUCLA",
-   "team": "UCLA",
-   "delta": 2,
-   "prev": 36,
-   "now": 38
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28UTEPNIU",
-   "team": "Northern Illinois",
-   "delta": 2,
-   "prev": 64,
-   "now": 66
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28UTEPNIU",
-   "team": "UTEP",
-   "delta": -2,
-   "prev": 37,
-   "now": 35
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28ILSTPEAY",
-   "team": "Austin Peay",
-   "delta": 6,
-   "prev": 54,
-   "now": 60
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28ILSTPEAY",
-   "team": "Illinois St.",
-   "delta": -5,
-   "prev": 46,
-   "now": 41
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28IWMONT",
-   "team": "Incarnate Word",
-   "delta": -3,
-   "prev": 33,
-   "now": 30
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28IWMONT",
-   "team": "Montana",
-   "delta": 5,
-   "prev": 66,
-   "now": 71
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28ASUARIZ",
-   "team": "Arizona",
-   "delta": 2,
-   "prev": 73,
-   "now": 75
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28ASUARIZ",
-   "team": "Arizona St.",
-   "delta": -2,
-   "prev": 28,
-   "now": 26
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28NEVUNLV",
-   "team": "Nevada",
-   "delta": 2,
-   "prev": 35,
-   "now": 37
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28ORSTFRES",
-   "team": "Fresno St.",
-   "delta": -2,
-   "prev": 57,
-   "now": 55
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26NOV28ORSTFRES",
-   "team": "Oregon St.",
+   "event_ticker": "KXNCAAFGAME-26DEC05TOLBUFF",
+   "team": "Toledo",
    "delta": 3,
-   "prev": 43,
-   "now": 46
+   "prev": 70,
+   "now": 73
+  },
+  {
+   "event_ticker": "KXNCAAFGAME-26DEC05AAMUPV",
+   "team": "Alabama A&M",
+   "delta": 7,
+   "prev": 42,
+   "now": 49
   },
   {
    "event_ticker": "KXNCAAFGAME-26DEC05AAMUPV",
    "team": "Prairie View A&M",
-   "delta": 2,
-   "prev": 58,
-   "now": 60
+   "delta": -8,
+   "prev": 60,
+   "now": 52
+  },
+  {
+   "event_ticker": "KXNCAAFGAME-26DEC05TEXUGA",
+   "team": "Georgia",
+   "delta": 4,
+   "prev": 71,
+   "now": 75
+  },
+  {
+   "event_ticker": "KXNCAAFGAME-26DEC05TEXUGA",
+   "team": "Texas",
+   "delta": -4,
+   "prev": 30,
+   "now": 26
   }
  ],
  "new_games": [
-  "KXNCAAFGAME-26DEC05TOLBUFF",
-  "KXNCAAFGAME-26DEC05TEXUGA"
+  "KXNCAAFGAME-26DEC04JVSTLIB",
+  "KXNCAAFGAME-26DEC04LTGASO",
+  "KXNCAAFGAME-26DEC05TNTCYSU",
+  "KXNCAAFGAME-26DEC05UNDMER",
+  "KXNCAAFGAME-26DEC05LEHSFA",
+  "KXNCAAFGAME-26DEC05PEAYLAM",
+  "KXNCAAFGAME-26DEC05HARVMTST",
+  "KXNCAAFGAME-26DEC05WEBSDST",
+  "KXNCAAFGAME-26DEC05MONTTARL",
+  "KXNCAAFGAME-26DEC05INDUCLA",
+  "KXNCAAFGAME-26DEC05UNTUTSA",
+  "KXNCAAFGAME-26DEC05NAUSDAK",
+  "KXNCAAFGAME-26DEC12NAVYARMY"
  ]
 }
