@@ -1,40 +1,8 @@
 {
- "updated_at": "2026-11-30T18:50:00Z",
+ "updated_at": "2026-12-01T18:49:59Z",
  "source": "Kalshi public trade-api v2 (server-side snapshot; browser CORS-blocked)",
  "series_ticker": "KXNFLGAME",
  "games": [
-  {
-   "event_ticker": "KXNFLGAME-26NOV30CARTB",
-   "title": "Carolina vs Tampa Bay",
-   "sub_title": "CAR vs TB (Nov 30)",
-   "occ": "2026-12-01T04:15:00Z",
-   "markets": [
-    {
-     "ticker": "KXNFLGAME-26NOV30CARTB-CAR",
-     "title": "Carolina wins",
-     "kind": "winner",
-     "team": "Carolina",
-     "yes_bid": 36,
-     "yes_ask": 37,
-     "last": 37,
-     "volume": "2162769.22",
-     "volume_24h": "2024002.50",
-     "close_time": "2026-12-03T01:15:00Z"
-    },
-    {
-     "ticker": "KXNFLGAME-26NOV30CARTB-TB",
-     "title": "Tampa Bay wins",
-     "kind": "winner",
-     "team": "Tampa Bay",
-     "yes_bid": 63,
-     "yes_ask": 64,
-     "last": 64,
-     "volume": "699200.46",
-     "volume_24h": "660846.59",
-     "close_time": "2026-12-03T01:15:00Z"
-    }
-   ]
-  },
   {
    "event_ticker": "KXNFLGAME-26DEC03KCLAR",
    "title": "Kansas City vs Los Angeles R",
@@ -47,10 +15,10 @@
      "kind": "winner",
      "team": "Kansas City",
      "yes_bid": 54,
-     "yes_ask": 55,
-     "last": 55,
-     "volume": "187361.40",
-     "volume_24h": "127454.04",
+     "yes_ask": 56,
+     "last": 56,
+     "volume": "463707.41",
+     "volume_24h": "276175.01",
      "close_time": "2026-12-06T01:15:00Z"
     },
     {
@@ -61,8 +29,8 @@
      "yes_bid": 45,
      "yes_ask": 46,
      "last": 46,
-     "volume": "99934.07",
-     "volume_24h": "64033.52",
+     "volume": "300177.63",
+     "volume_24h": "200010.52",
      "close_time": "2026-12-06T01:15:00Z"
     }
    ]
@@ -78,11 +46,11 @@
      "title": "Cincinnati wins",
      "kind": "winner",
      "team": "Cincinnati",
-     "yes_bid": 76,
-     "yes_ask": 77,
-     "last": 77,
-     "volume": "21868.01",
-     "volume_24h": "18819.33",
+     "yes_bid": 75,
+     "yes_ask": 76,
+     "last": 76,
+     "volume": "31154.02",
+     "volume_24h": "9194.53",
      "close_time": "2026-12-08T18:00:00Z"
     },
     {
@@ -90,11 +58,11 @@
      "title": "Cleveland wins",
      "kind": "winner",
      "team": "Cleveland",
-     "yes_bid": 23,
-     "yes_ask": 24,
-     "last": 24,
-     "volume": "25008.34",
-     "volume_24h": "21204.58",
+     "yes_bid": 24,
+     "yes_ask": 25,
+     "last": 25,
+     "volume": "42522.05",
+     "volume_24h": "17249.41",
      "close_time": "2026-12-08T18:00:00Z"
     }
    ]
@@ -110,11 +78,11 @@
      "title": "Atlanta wins",
      "kind": "winner",
      "team": "Atlanta",
-     "yes_bid": 31,
-     "yes_ask": 32,
-     "last": 32,
-     "volume": "5318.68",
-     "volume_24h": "3322.20",
+     "yes_bid": 30,
+     "yes_ask": 31,
+     "last": 31,
+     "volume": "12377.42",
+     "volume_24h": "7058.74",
      "close_time": "2026-12-08T18:00:00Z"
     },
     {
@@ -122,11 +90,11 @@
      "title": "Detroit wins",
      "kind": "winner",
      "team": "Detroit",
-     "yes_bid": 68,
-     "yes_ask": 69,
-     "last": 69,
-     "volume": "37334.48",
-     "volume_24h": "23841.25",
+     "yes_bid": 69,
+     "yes_ask": 70,
+     "last": 70,
+     "volume": "50648.93",
+     "volume_24h": "13057.97",
      "close_time": "2026-12-08T18:00:00Z"
     }
    ]
@@ -142,11 +110,11 @@
      "title": "Green Bay wins",
      "kind": "winner",
      "team": "Green Bay",
-     "yes_bid": 72,
-     "yes_ask": 73,
-     "last": 73,
-     "volume": "18420.49",
-     "volume_24h": "4663.84",
+     "yes_bid": 74,
+     "yes_ask": 75,
+     "last": 75,
+     "volume": "28482.13",
+     "volume_24h": "10074.64",
      "close_time": "2026-12-08T18:00:00Z"
     },
     {
@@ -155,10 +123,10 @@
      "kind": "winner",
      "team": "New Orleans",
      "yes_bid": 26,
-     "yes_ask": 28,
-     "last": 28,
-     "volume": "6087.46",
-     "volume_24h": "2957.06",
+     "yes_ask": 27,
+     "last": 27,
+     "volume": "12144.72",
+     "volume_24h": "5986.80",
      "close_time": "2026-12-08T18:00:00Z"
     }
    ]
@@ -177,8 +145,8 @@
      "yes_bid": 63,
      "yes_ask": 64,
      "last": 64,
-     "volume": "61014.40",
-     "volume_24h": "24750.88",
+     "volume": "90716.19",
+     "volume_24h": "29698.01",
      "close_time": "2026-12-08T18:00:00Z"
     },
     {
@@ -189,8 +157,8 @@
      "yes_bid": 36,
      "yes_ask": 37,
      "last": 37,
-     "volume": "30975.59",
-     "volume_24h": "17606.69",
+     "volume": "55529.13",
+     "volume_24h": "24982.25",
      "close_time": "2026-12-08T18:00:00Z"
     }
    ]
@@ -206,11 +174,11 @@
      "title": "Los Angeles C wins",
      "kind": "winner",
      "team": "Los Angeles C",
-     "yes_bid": 25,
-     "yes_ask": 26,
-     "last": 26,
-     "volume": "14348.11",
-     "volume_24h": "7888.00",
+     "yes_bid": 24,
+     "yes_ask": 25,
+     "last": 25,
+     "volume": "25955.76",
+     "volume_24h": "11424.94",
      "close_time": "2026-12-08T18:00:00Z"
     },
     {
@@ -218,11 +186,11 @@
      "title": "Tampa Bay wins",
      "kind": "winner",
      "team": "Tampa Bay",
-     "yes_bid": 74,
-     "yes_ask": 75,
-     "last": 75,
-     "volume": "7710.26",
-     "volume_24h": "3330.03",
+     "yes_bid": 75,
+     "yes_ask": 76,
+     "last": 76,
+     "volume": "11051.22",
+     "volume_24h": "3348.82",
      "close_time": "2026-12-08T18:00:00Z"
     }
    ]
@@ -238,11 +206,11 @@
      "title": "New York G wins",
      "kind": "winner",
      "team": "New York G",
-     "yes_bid": 29,
-     "yes_ask": 31,
-     "last": 31,
-     "volume": "89895.82",
-     "volume_24h": "52137.23",
+     "yes_bid": 28,
+     "yes_ask": 29,
+     "last": 29,
+     "volume": "170704.48",
+     "volume_24h": "79802.17",
      "close_time": "2026-12-08T18:00:00Z"
     },
     {
@@ -250,11 +218,11 @@
      "title": "San Francisco wins",
      "kind": "winner",
      "team": "San Francisco",
-     "yes_bid": 70,
-     "yes_ask": 71,
+     "yes_bid": 71,
+     "yes_ask": 72,
      "last": 71,
-     "volume": "79896.70",
-     "volume_24h": "63023.18",
+     "volume": "172594.18",
+     "volume_24h": "92865.86",
      "close_time": "2026-12-08T18:00:00Z"
     }
    ]
@@ -273,8 +241,8 @@
      "yes_bid": 29,
      "yes_ask": 30,
      "last": 30,
-     "volume": "4638.95",
-     "volume_24h": "2391.04",
+     "volume": "8060.56",
+     "volume_24h": "3407.58",
      "close_time": "2026-12-08T18:00:00Z"
     },
     {
@@ -282,11 +250,11 @@
      "title": "Washington wins",
      "kind": "winner",
      "team": "Washington",
-     "yes_bid": 69,
+     "yes_bid": 70,
      "yes_ask": 71,
      "last": 71,
-     "volume": "16028.99",
-     "volume_24h": "9764.13",
+     "volume": "23792.27",
+     "volume_24h": "7721.88",
      "close_time": "2026-12-08T18:00:00Z"
     }
    ]
@@ -304,9 +272,9 @@
      "team": "Denver",
      "yes_bid": 90,
      "yes_ask": 91,
-     "last": 90,
-     "volume": "36489.20",
-     "volume_24h": "25069.30",
+     "last": 91,
+     "volume": "51828.18",
+     "volume_24h": "15239.80",
      "close_time": "2026-12-08T21:05:00Z"
     },
     {
@@ -317,8 +285,8 @@
      "yes_bid": 9,
      "yes_ask": 10,
      "last": 10,
-     "volume": "71363.03",
-     "volume_24h": "41366.54",
+     "volume": "172679.48",
+     "volume_24h": "98503.80",
      "close_time": "2026-12-08T21:05:00Z"
     }
    ]
@@ -336,9 +304,9 @@
      "team": "Arizona",
      "yes_bid": 33,
      "yes_ask": 34,
-     "last": 35,
-     "volume": "7241.31",
-     "volume_24h": "3288.51",
+     "last": 33,
+     "volume": "12085.11",
+     "volume_24h": "4843.80",
      "close_time": "2026-12-08T21:05:00Z"
     },
     {
@@ -347,10 +315,10 @@
      "kind": "winner",
      "team": "Philadelphia",
      "yes_bid": 66,
-     "yes_ask": 67,
-     "last": 67,
-     "volume": "8211.29",
-     "volume_24h": "2588.50",
+     "yes_ask": 68,
+     "last": 68,
+     "volume": "12934.30",
+     "volume_24h": "4924.32",
      "close_time": "2026-12-08T21:05:00Z"
     }
    ]
@@ -369,8 +337,8 @@
      "yes_bid": 81,
      "yes_ask": 82,
      "last": 82,
-     "volume": "46145.02",
-     "volume_24h": "27785.63",
+     "volume": "53500.05",
+     "volume_24h": "7264.71",
      "close_time": "2026-12-08T21:25:00Z"
     },
     {
@@ -381,8 +349,8 @@
      "yes_bid": 18,
      "yes_ask": 19,
      "last": 19,
-     "volume": "55146.18",
-     "volume_24h": "28576.33",
+     "volume": "75674.48",
+     "volume_24h": "20583.11",
      "close_time": "2026-12-08T21:25:00Z"
     }
    ]
@@ -401,8 +369,8 @@
      "yes_bid": 28,
      "yes_ask": 29,
      "last": 29,
-     "volume": "4377.21",
-     "volume_24h": "2766.36",
+     "volume": "41053.45",
+     "volume_24h": "36607.25",
      "close_time": "2026-12-08T21:25:00Z"
     },
     {
@@ -413,8 +381,8 @@
      "yes_bid": 72,
      "yes_ask": 73,
      "last": 73,
-     "volume": "9247.88",
-     "volume_24h": "5963.31",
+     "volume": "21040.91",
+     "volume_24h": "11801.11",
      "close_time": "2026-12-08T21:25:00Z"
     }
    ]
@@ -430,11 +398,11 @@
      "title": "Houston wins",
      "kind": "winner",
      "team": "Houston",
-     "yes_bid": 59,
-     "yes_ask": 60,
-     "last": 60,
-     "volume": "5434.40",
-     "volume_24h": "3272.60",
+     "yes_bid": 58,
+     "yes_ask": 59,
+     "last": 59,
+     "volume": "8982.25",
+     "volume_24h": "3474.93",
      "close_time": "2026-12-09T01:20:00Z"
     },
     {
@@ -442,11 +410,11 @@
      "title": "Pittsburgh wins",
      "kind": "winner",
      "team": "Pittsburgh",
-     "yes_bid": 40,
-     "yes_ask": 41,
-     "last": 40,
-     "volume": "43552.80",
-     "volume_24h": "14220.48",
+     "yes_bid": 41,
+     "yes_ask": 42,
+     "last": 43,
+     "volume": "70595.90",
+     "volume_24h": "26542.44",
      "close_time": "2026-12-09T01:20:00Z"
     }
    ]
@@ -462,11 +430,11 @@
      "title": "Dallas wins",
      "kind": "winner",
      "team": "Dallas",
-     "yes_bid": 26,
-     "yes_ask": 27,
-     "last": 27,
-     "volume": "37726.11",
-     "volume_24h": "20575.74",
+     "yes_bid": 27,
+     "yes_ask": 28,
+     "last": 28,
+     "volume": "82947.60",
+     "volume_24h": "45380.17",
      "close_time": "2026-12-10T01:15:00Z"
     },
     {
@@ -477,190 +445,518 @@
      "yes_bid": 73,
      "yes_ask": 74,
      "last": 74,
-     "volume": "8638.73",
-     "volume_24h": "4574.43",
+     "volume": "14406.13",
+     "volume_24h": "5768.72",
      "close_time": "2026-12-10T01:15:00Z"
+    }
+   ]
+  },
+  {
+   "event_ticker": "KXNFLGAME-26DEC10MINNE",
+   "title": "Minnesota vs New England",
+   "sub_title": "MIN vs NE (Dec 10)",
+   "occ": "2026-12-11T04:15:00Z",
+   "markets": [
+    {
+     "ticker": "KXNFLGAME-26DEC10MINNE-MIN",
+     "title": "Minnesota wins",
+     "kind": "winner",
+     "team": "Minnesota",
+     "yes_bid": 73,
+     "yes_ask": 74,
+     "last": 57,
+     "volume": "417.51",
+     "volume_24h": "417.51",
+     "close_time": "2026-12-13T01:15:00Z"
+    },
+    {
+     "ticker": "KXNFLGAME-26DEC10MINNE-NE",
+     "title": "New England wins",
+     "kind": "winner",
+     "team": "New England",
+     "yes_bid": 25,
+     "yes_ask": 27,
+     "last": 27,
+     "volume": "176.05",
+     "volume_24h": "176.05",
+     "close_time": "2026-12-13T01:15:00Z"
+    }
+   ]
+  },
+  {
+   "event_ticker": "KXNFLGAME-26DEC13ATLCLE",
+   "title": "Atlanta vs Cleveland",
+   "sub_title": "ATL vs CLE (Dec 13)",
+   "occ": "2026-12-13T21:00:00Z",
+   "markets": [
+    {
+     "ticker": "KXNFLGAME-26DEC13ATLCLE-ATL",
+     "title": "Atlanta wins",
+     "kind": "winner",
+     "team": "Atlanta",
+     "yes_bid": 50,
+     "yes_ask": 53,
+     "last": 51,
+     "volume": "0.18",
+     "volume_24h": "0.18",
+     "close_time": "2026-12-15T18:00:00Z"
+    },
+    {
+     "ticker": "KXNFLGAME-26DEC13ATLCLE-CLE",
+     "title": "Cleveland wins",
+     "kind": "winner",
+     "team": "Cleveland",
+     "yes_bid": 48,
+     "yes_ask": 50,
+     "last": 54,
+     "volume": "14.94",
+     "volume_24h": "14.94",
+     "close_time": "2026-12-15T18:00:00Z"
+    }
+   ]
+  },
+  {
+   "event_ticker": "KXNFLGAME-26DEC13CHIMIA",
+   "title": "Chicago vs Miami",
+   "sub_title": "CHI vs MIA (Dec 13)",
+   "occ": "2026-12-13T21:00:00Z",
+   "markets": [
+    {
+     "ticker": "KXNFLGAME-26DEC13CHIMIA-CHI",
+     "title": "Chicago wins",
+     "kind": "winner",
+     "team": "Chicago",
+     "yes_bid": 91,
+     "yes_ask": 92,
+     "last": 92,
+     "volume": "293.70",
+     "volume_24h": "293.70",
+     "close_time": "2026-12-15T18:00:00Z"
+    },
+    {
+     "ticker": "KXNFLGAME-26DEC13CHIMIA-MIA",
+     "title": "Miami wins",
+     "kind": "winner",
+     "team": "Miami",
+     "yes_bid": 9,
+     "yes_ask": 10,
+     "last": 10,
+     "volume": "232.30",
+     "volume_24h": "232.30",
+     "close_time": "2026-12-15T18:00:00Z"
+    }
+   ]
+  },
+  {
+   "event_ticker": "KXNFLGAME-26DEC13DENNYJ",
+   "title": "Denver vs New York J",
+   "sub_title": "DEN vs NYJ (Dec 13)",
+   "occ": "2026-12-13T21:00:00Z",
+   "markets": [
+    {
+     "ticker": "KXNFLGAME-26DEC13DENNYJ-DEN",
+     "title": "Denver wins",
+     "kind": "winner",
+     "team": "Denver",
+     "yes_bid": 61,
+     "yes_ask": 67,
+     "last": 68,
+     "volume": "87.37",
+     "volume_24h": "87.37",
+     "close_time": "2026-12-15T18:00:00Z"
+    },
+    {
+     "ticker": "KXNFLGAME-26DEC13DENNYJ-NYJ",
+     "title": "New York J wins",
+     "kind": "winner",
+     "team": "New York J",
+     "yes_bid": 33,
+     "yes_ask": 39,
+     "last": 53,
+     "volume": "128.28",
+     "volume_24h": "128.28",
+     "close_time": "2026-12-15T18:00:00Z"
+    }
+   ]
+  },
+  {
+   "event_ticker": "KXNFLGAME-26DEC13HOUWAS",
+   "title": "Houston vs Washington",
+   "sub_title": "HOU vs WAS (Dec 13)",
+   "occ": "2026-12-13T21:00:00Z",
+   "markets": [
+    {
+     "ticker": "KXNFLGAME-26DEC13HOUWAS-HOU",
+     "title": "Houston wins",
+     "kind": "winner",
+     "team": "Houston",
+     "yes_bid": 53,
+     "yes_ask": 56,
+     "last": 56,
+     "volume": "678.14",
+     "volume_24h": "657.14",
+     "close_time": "2026-12-15T18:00:00Z"
+    },
+    {
+     "ticker": "KXNFLGAME-26DEC13HOUWAS-WAS",
+     "title": "Washington wins",
+     "kind": "winner",
+     "team": "Washington",
+     "yes_bid": 44,
+     "yes_ask": 46,
+     "last": 42,
+     "volume": "641.14",
+     "volume_24h": "641.14",
+     "close_time": "2026-12-15T18:00:00Z"
+    }
+   ]
+  },
+  {
+   "event_ticker": "KXNFLGAME-26DEC13INDPHI",
+   "title": "Indianapolis vs Philadelphia",
+   "sub_title": "IND vs PHI (Dec 13)",
+   "occ": "2026-12-13T21:00:00Z",
+   "markets": [
+    {
+     "ticker": "KXNFLGAME-26DEC13INDPHI-IND",
+     "title": "Indianapolis wins",
+     "kind": "winner",
+     "team": "Indianapolis",
+     "yes_bid": 41,
+     "yes_ask": 42,
+     "last": 43,
+     "volume": "55.52",
+     "volume_24h": "55.52",
+     "close_time": "2026-12-15T18:00:00Z"
+    },
+    {
+     "ticker": "KXNFLGAME-26DEC13INDPHI-PHI",
+     "title": "Philadelphia wins",
+     "kind": "winner",
+     "team": "Philadelphia",
+     "yes_bid": 59,
+     "yes_ask": 60,
+     "last": 60,
+     "volume": "26.99",
+     "volume_24h": "26.99",
+     "close_time": "2026-12-15T18:00:00Z"
+    }
+   ]
+  },
+  {
+   "event_ticker": "KXNFLGAME-26DEC13NOCAR",
+   "title": "New Orleans vs Carolina",
+   "sub_title": "NO vs CAR (Dec 13)",
+   "occ": "2026-12-13T21:00:00Z",
+   "markets": [
+    {
+     "ticker": "KXNFLGAME-26DEC13NOCAR-CAR",
+     "title": "Carolina wins",
+     "kind": "winner",
+     "team": "Carolina",
+     "yes_bid": 66,
+     "yes_ask": 67,
+     "last": 70,
+     "volume": "41.84",
+     "volume_24h": "41.84",
+     "close_time": "2026-12-15T18:00:00Z"
+    },
+    {
+     "ticker": "KXNFLGAME-26DEC13NOCAR-NO",
+     "title": "New Orleans wins",
+     "kind": "winner",
+     "team": "New Orleans",
+     "yes_bid": 33,
+     "yes_ask": 35,
+     "last": 40,
+     "volume": "2.20",
+     "volume_24h": "2.20",
+     "close_time": "2026-12-15T18:00:00Z"
+    }
+   ]
+  },
+  {
+   "event_ticker": "KXNFLGAME-26DEC13TBBAL",
+   "title": "Tampa Bay vs Baltimore",
+   "sub_title": "TB vs BAL (Dec 13)",
+   "occ": "2026-12-13T21:00:00Z",
+   "markets": [
+    {
+     "ticker": "KXNFLGAME-26DEC13TBBAL-BAL",
+     "title": "Baltimore wins",
+     "kind": "winner",
+     "team": "Baltimore",
+     "yes_bid": 48,
+     "yes_ask": 51,
+     "last": 51,
+     "volume": "99.88",
+     "volume_24h": "90.39",
+     "close_time": "2026-12-15T18:00:00Z"
+    },
+    {
+     "ticker": "KXNFLGAME-26DEC13TBBAL-TB",
+     "title": "Tampa Bay wins",
+     "kind": "winner",
+     "team": "Tampa Bay",
+     "yes_bid": 52,
+     "yes_ask": 53,
+     "last": 58,
+     "volume": "1299.42",
+     "volume_24h": "1299.42",
+     "close_time": "2026-12-15T18:00:00Z"
+    }
+   ]
+  },
+  {
+   "event_ticker": "KXNFLGAME-26DEC13TENDET",
+   "title": "Tennessee vs Detroit",
+   "sub_title": "TEN vs DET (Dec 13)",
+   "occ": "2026-12-13T21:00:00Z",
+   "markets": [
+    {
+     "ticker": "KXNFLGAME-26DEC13TENDET-DET",
+     "title": "Detroit wins",
+     "kind": "winner",
+     "team": "Detroit",
+     "yes_bid": 87,
+     "yes_ask": 90,
+     "last": 84,
+     "volume": "121.64",
+     "volume_24h": "121.64",
+     "close_time": "2026-12-15T18:00:00Z"
+    },
+    {
+     "ticker": "KXNFLGAME-26DEC13TENDET-TEN",
+     "title": "Tennessee wins",
+     "kind": "winner",
+     "team": "Tennessee",
+     "yes_bid": 11,
+     "yes_ask": 14,
+     "last": 18,
+     "volume": "19.37",
+     "volume_24h": "19.37",
+     "close_time": "2026-12-15T18:00:00Z"
+    }
+   ]
+  },
+  {
+   "event_ticker": "KXNFLGAME-26DEC13LACLV",
+   "title": "Los Angeles C vs Las Vegas",
+   "sub_title": "LAC vs LV (Dec 13)",
+   "occ": "2026-12-14T00:05:00Z",
+   "markets": [
+    {
+     "ticker": "KXNFLGAME-26DEC13LACLV-LV",
+     "title": "Las Vegas wins",
+     "kind": "winner",
+     "team": "Las Vegas",
+     "yes_bid": 55,
+     "yes_ask": 58,
+     "last": 57,
+     "volume": "488.41",
+     "volume_24h": "488.41",
+     "close_time": "2026-12-15T21:05:00Z"
+    },
+    {
+     "ticker": "KXNFLGAME-26DEC13LACLV-LAC",
+     "title": "Los Angeles C wins",
+     "kind": "winner",
+     "team": "Los Angeles C",
+     "yes_bid": 43,
+     "yes_ask": 45,
+     "last": 47,
+     "volume": "215.35",
+     "volume_24h": "215.35",
+     "close_time": "2026-12-15T21:05:00Z"
+    }
+   ]
+  },
+  {
+   "event_ticker": "KXNFLGAME-26DEC13KCCIN",
+   "title": "Kansas City vs Cincinnati",
+   "sub_title": "KC vs CIN (Dec 13)",
+   "occ": "2026-12-14T00:25:00Z",
+   "markets": [
+    {
+     "ticker": "KXNFLGAME-26DEC13KCCIN-CIN",
+     "title": "Cincinnati wins",
+     "kind": "winner",
+     "team": "Cincinnati",
+     "yes_bid": 56,
+     "yes_ask": 57,
+     "last": 57,
+     "volume": "392.19",
+     "volume_24h": "392.19",
+     "close_time": "2026-12-15T21:25:00Z"
+    },
+    {
+     "ticker": "KXNFLGAME-26DEC13KCCIN-KC",
+     "title": "Kansas City wins",
+     "kind": "winner",
+     "team": "Kansas City",
+     "yes_bid": 44,
+     "yes_ask": 45,
+     "last": 45,
+     "volume": "7361.02",
+     "volume_24h": "7361.02",
+     "close_time": "2026-12-15T21:25:00Z"
+    }
+   ]
+  },
+  {
+   "event_ticker": "KXNFLGAME-26DEC13LARSF",
+   "title": "Los Angeles R vs San Francisco",
+   "sub_title": "LAR vs SF (Dec 13)",
+   "occ": "2026-12-14T00:25:00Z",
+   "markets": [
+    {
+     "ticker": "KXNFLGAME-26DEC13LARSF-LAR",
+     "title": "Los Angeles R wins",
+     "kind": "winner",
+     "team": "Los Angeles R",
+     "yes_bid": 38,
+     "yes_ask": 41,
+     "last": 40,
+     "volume": "6.31",
+     "volume_24h": "6.31",
+     "close_time": "2026-12-15T21:25:00Z"
+    },
+    {
+     "ticker": "KXNFLGAME-26DEC13LARSF-SF",
+     "title": "San Francisco wins",
+     "kind": "winner",
+     "team": "San Francisco",
+     "yes_bid": 60,
+     "yes_ask": 62,
+     "last": 65,
+     "volume": "58.12",
+     "volume_24h": "58.12",
+     "close_time": "2026-12-15T21:25:00Z"
+    }
+   ]
+  },
+  {
+   "event_ticker": "KXNFLGAME-26DEC13NYGSEA",
+   "title": "New York G vs Seattle",
+   "sub_title": "NYG vs SEA (Dec 13)",
+   "occ": "2026-12-14T00:25:00Z",
+   "markets": [
+    {
+     "ticker": "KXNFLGAME-26DEC13NYGSEA-NYG",
+     "title": "New York G wins",
+     "kind": "winner",
+     "team": "New York G",
+     "yes_bid": 24,
+     "yes_ask": 27,
+     "last": 35,
+     "volume": "145.99",
+     "volume_24h": "145.99",
+     "close_time": "2026-12-15T21:25:00Z"
+    },
+    {
+     "ticker": "KXNFLGAME-26DEC13NYGSEA-SEA",
+     "title": "Seattle wins",
+     "kind": "winner",
+     "team": "Seattle",
+     "yes_bid": 73,
+     "yes_ask": 76,
+     "last": 56,
+     "volume": "31.85",
+     "volume_24h": "31.85",
+     "close_time": "2026-12-15T21:25:00Z"
+    }
+   ]
+  },
+  {
+   "event_ticker": "KXNFLGAME-26DEC13BUFGB",
+   "title": "Buffalo vs Green Bay",
+   "sub_title": "BUF vs GB (Dec 13)",
+   "occ": "2026-12-14T04:20:00Z",
+   "markets": [
+    {
+     "ticker": "KXNFLGAME-26DEC13BUFGB-BUF",
+     "title": "Buffalo wins",
+     "kind": "winner",
+     "team": "Buffalo",
+     "yes_bid": 56,
+     "yes_ask": 57,
+     "last": 57,
+     "volume": "217.26",
+     "volume_24h": "217.26",
+     "close_time": "2026-12-16T01:20:00Z"
+    },
+    {
+     "ticker": "KXNFLGAME-26DEC13BUFGB-GB",
+     "title": "Green Bay wins",
+     "kind": "winner",
+     "team": "Green Bay",
+     "yes_bid": 44,
+     "yes_ask": 45,
+     "last": 45,
+     "volume": "30.64",
+     "volume_24h": "28.51",
+     "close_time": "2026-12-16T01:20:00Z"
+    }
+   ]
+  },
+  {
+   "event_ticker": "KXNFLGAME-26DEC14PITJAC",
+   "title": "Pittsburgh vs Jacksonville",
+   "sub_title": "PIT vs JAC (Dec 14)",
+   "occ": "2026-12-15T04:15:00Z",
+   "markets": [
+    {
+     "ticker": "KXNFLGAME-26DEC14PITJAC-JAC",
+     "title": "Jacksonville wins",
+     "kind": "winner",
+     "team": "Jacksonville",
+     "yes_bid": 73,
+     "yes_ask": 75,
+     "last": 80,
+     "volume": "21.46",
+     "volume_24h": "21.46",
+     "close_time": "2026-12-17T01:15:00Z"
+    },
+    {
+     "ticker": "KXNFLGAME-26DEC14PITJAC-PIT",
+     "title": "Pittsburgh wins",
+     "kind": "winner",
+     "team": "Pittsburgh",
+     "yes_bid": 27,
+     "yes_ask": 28,
+     "last": 28,
+     "volume": "280.83",
+     "volume_24h": "277.43",
+     "close_time": "2026-12-17T01:15:00Z"
     }
    ]
   }
  ],
- "prev_at": "2026-11-29T18:49:27Z",
+ "prev_at": "2026-11-30T18:50:00Z",
  "moves": [
-  {
-   "event_ticker": "KXNFLGAME-26NOV30CARTB",
-   "team": "Carolina",
-   "delta": -3,
-   "prev": 40,
-   "now": 37
-  },
-  {
-   "event_ticker": "KXNFLGAME-26NOV30CARTB",
-   "team": "Tampa Bay",
-   "delta": 3,
-   "prev": 61,
-   "now": 64
-  },
-  {
-   "event_ticker": "KXNFLGAME-26DEC06CINCLE",
-   "team": "Cincinnati",
-   "delta": 8,
-   "prev": 69,
-   "now": 77
-  },
-  {
-   "event_ticker": "KXNFLGAME-26DEC06CINCLE",
-   "team": "Cleveland",
-   "delta": -7,
-   "prev": 31,
-   "now": 24
-  },
   {
    "event_ticker": "KXNFLGAME-26DEC06GBNO",
    "team": "Green Bay",
-   "delta": 5,
-   "prev": 68,
-   "now": 73
-  },
-  {
-   "event_ticker": "KXNFLGAME-26DEC06GBNO",
-   "team": "New Orleans",
-   "delta": -6,
-   "prev": 33,
-   "now": 27
-  },
-  {
-   "event_ticker": "KXNFLGAME-26DEC06JACCHI",
-   "team": "Chicago",
-   "delta": 3,
-   "prev": 61,
-   "now": 64
-  },
-  {
-   "event_ticker": "KXNFLGAME-26DEC06JACCHI",
-   "team": "Jacksonville",
-   "delta": -2,
-   "prev": 39,
-   "now": 37
-  },
-  {
-   "event_ticker": "KXNFLGAME-26DEC06LACTB",
-   "team": "Los Angeles C",
-   "delta": -3,
-   "prev": 29,
-   "now": 26
-  },
-  {
-   "event_ticker": "KXNFLGAME-26DEC06LACTB",
-   "team": "Tampa Bay",
-   "delta": 5,
-   "prev": 70,
-   "now": 75
-  },
-  {
-   "event_ticker": "KXNFLGAME-26DEC06SFNYG",
-   "team": "New York G",
-   "delta": -2,
-   "prev": 32,
-   "now": 30
-  },
-  {
-   "event_ticker": "KXNFLGAME-26DEC06SFNYG",
-   "team": "San Francisco",
-   "delta": 3,
-   "prev": 68,
-   "now": 71
-  },
-  {
-   "event_ticker": "KXNFLGAME-26DEC06WASTEN",
-   "team": "Washington",
    "delta": 2,
-   "prev": 68,
-   "now": 70
-  },
-  {
-   "event_ticker": "KXNFLGAME-26DEC06MIADEN",
-   "team": "Denver",
-   "delta": 4,
-   "prev": 87,
-   "now": 91
-  },
-  {
-   "event_ticker": "KXNFLGAME-26DEC06MIADEN",
-   "team": "Miami",
-   "delta": -3,
-   "prev": 13,
-   "now": 10
-  },
-  {
-   "event_ticker": "KXNFLGAME-26DEC06PHIARI",
-   "team": "Arizona",
-   "delta": -4,
-   "prev": 38,
-   "now": 34
-  },
-  {
-   "event_ticker": "KXNFLGAME-26DEC06PHIARI",
-   "team": "Philadelphia",
-   "delta": 5,
-   "prev": 62,
-   "now": 67
-  },
-  {
-   "event_ticker": "KXNFLGAME-26DEC06BUFNE",
-   "team": "Buffalo",
-   "delta": -5,
-   "prev": 87,
-   "now": 82
-  },
-  {
-   "event_ticker": "KXNFLGAME-26DEC06BUFNE",
-   "team": "New England",
-   "delta": 5,
-   "prev": 14,
-   "now": 19
-  },
-  {
-   "event_ticker": "KXNFLGAME-26DEC06CARMIN",
-   "team": "Carolina",
-   "delta": -2,
-   "prev": 31,
-   "now": 29
-  },
-  {
-   "event_ticker": "KXNFLGAME-26DEC06CARMIN",
-   "team": "Minnesota",
-   "delta": 4,
-   "prev": 69,
-   "now": 73
-  },
-  {
-   "event_ticker": "KXNFLGAME-26DEC06HOUPIT",
-   "team": "Houston",
-   "delta": -4,
-   "prev": 64,
-   "now": 60
-  },
-  {
-   "event_ticker": "KXNFLGAME-26DEC06HOUPIT",
-   "team": "Pittsburgh",
-   "delta": 3,
-   "prev": 38,
-   "now": 41
-  },
-  {
-   "event_ticker": "KXNFLGAME-26DEC07DALSEA",
-   "team": "Dallas",
-   "delta": -2,
-   "prev": 29,
-   "now": 27
-  },
-  {
-   "event_ticker": "KXNFLGAME-26DEC07DALSEA",
-   "team": "Seattle",
-   "delta": 3,
-   "prev": 71,
-   "now": 74
+   "prev": 73,
+   "now": 75
   }
  ],
- "new_games": []
+ "new_games": [
+  "KXNFLGAME-26DEC10MINNE",
+  "KXNFLGAME-26DEC13ATLCLE",
+  "KXNFLGAME-26DEC13CHIMIA",
+  "KXNFLGAME-26DEC13DENNYJ",
+  "KXNFLGAME-26DEC13HOUWAS",
+  "KXNFLGAME-26DEC13INDPHI",
+  "KXNFLGAME-26DEC13NOCAR",
+  "KXNFLGAME-26DEC13TBBAL",
+  "KXNFLGAME-26DEC13TENDET",
+  "KXNFLGAME-26DEC13LACLV",
+  "KXNFLGAME-26DEC13KCCIN",
+  "KXNFLGAME-26DEC13LARSF",
+  "KXNFLGAME-26DEC13NYGSEA",
+  "KXNFLGAME-26DEC13BUFGB",
+  "KXNFLGAME-26DEC14PITJAC"
+ ]
 }
