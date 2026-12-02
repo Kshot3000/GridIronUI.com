@@ -1,11 +1,11 @@
 {
- "updated_at": "2026-12-01T18:50:29Z",
+ "updated_at": "2026-12-02T18:50:20Z",
  "source": "Kalshi public trade-api v2 (server-side snapshot; browser CORS-blocked)",
  "series_ticker": "KXNCAAFGAME",
  "games": [
   {
    "event_ticker": "KXNCAAFGAME-26DEC04JVSTLIB",
-   "title": "Jacksonville St. vs Liberty",
+   "title": "Conference USA Championship: Jacksonville St. vs Liberty",
    "sub_title": "JVST vs LIB (Dec 4)",
    "occ": "2026-12-05T02:00:00Z",
    "markets": [
@@ -14,11 +14,11 @@
      "title": "Jacksonville St. wins",
      "kind": "winner",
      "team": "Jacksonville St.",
-     "yes_bid": 18,
-     "yes_ask": 19,
-     "last": 19,
-     "volume": "28110.48",
-     "volume_24h": "23422.61",
+     "yes_bid": 17,
+     "yes_ask": 18,
+     "last": 18,
+     "volume": "48459.57",
+     "volume_24h": "20683.82",
      "close_time": "2026-12-06T23:00:00Z"
     },
     {
@@ -29,8 +29,8 @@
      "yes_bid": 81,
      "yes_ask": 82,
      "last": 82,
-     "volume": "7013.87",
-     "volume_24h": "2677.38",
+     "volume": "11681.99",
+     "volume_24h": "4668.12",
      "close_time": "2026-12-06T23:00:00Z"
     }
    ]
@@ -49,8 +49,8 @@
      "yes_bid": 57,
      "yes_ask": 58,
      "last": 58,
-     "volume": "9556.42",
-     "volume_24h": "2340.92",
+     "volume": "14631.62",
+     "volume_24h": "5117.07",
      "close_time": "2026-12-07T00:00:00Z"
     },
     {
@@ -61,8 +61,8 @@
      "yes_bid": 43,
      "yes_ask": 44,
      "last": 44,
-     "volume": "22139.81",
-     "volume_24h": "11741.39",
+     "volume": "23772.23",
+     "volume_24h": "1632.42",
      "close_time": "2026-12-07T00:00:00Z"
     }
    ]
@@ -81,8 +81,8 @@
      "yes_bid": 86,
      "yes_ask": 87,
      "last": 87,
-     "volume": "16642.91",
-     "volume_24h": "4105.46",
+     "volume": "18650.57",
+     "volume_24h": "2007.66",
      "close_time": "2026-12-07T01:00:00Z"
     },
     {
@@ -92,9 +92,9 @@
      "team": "San Diego St.",
      "yes_bid": 13,
      "yes_ask": 14,
-     "last": 13,
-     "volume": "35498.64",
-     "volume_24h": "16827.07",
+     "last": 14,
+     "volume": "44132.25",
+     "volume_24h": "8744.99",
      "close_time": "2026-12-07T01:00:00Z"
     }
    ]
@@ -113,8 +113,8 @@
      "yes_bid": 43,
      "yes_ask": 44,
      "last": 44,
-     "volume": "143598.79",
-     "volume_24h": "21976.58",
+     "volume": "187648.93",
+     "volume_24h": "44044.47",
      "close_time": "2026-12-07T01:00:00Z"
     },
     {
@@ -125,8 +125,8 @@
      "yes_bid": 56,
      "yes_ask": 57,
      "last": 57,
-     "volume": "133887.84",
-     "volume_24h": "17562.81",
+     "volume": "156444.67",
+     "volume_24h": "22514.78",
      "close_time": "2026-12-07T01:00:00Z"
     }
    ]
@@ -144,9 +144,9 @@
      "team": "New Mexico",
      "yes_bid": 71,
      "yes_ask": 72,
-     "last": 72,
-     "volume": "1470.81",
-     "volume_24h": "389.32",
+     "last": 71,
+     "volume": "2450.13",
+     "volume_24h": "979.32",
      "close_time": "2026-12-07T02:00:00Z"
     },
     {
@@ -157,8 +157,8 @@
      "yes_bid": 28,
      "yes_ask": 29,
      "last": 29,
-     "volume": "13728.37",
-     "volume_24h": "7729.17",
+     "volume": "30986.94",
+     "volume_24h": "16847.95",
      "close_time": "2026-12-07T02:00:00Z"
     }
    ]
@@ -174,11 +174,11 @@
      "title": "Tennessee Tech wins",
      "kind": "winner",
      "team": "Tennessee Tech",
-     "yes_bid": 23,
-     "yes_ask": 24,
-     "last": 24,
-     "volume": "4545.23",
-     "volume_24h": "2781.48",
+     "yes_bid": 25,
+     "yes_ask": 26,
+     "last": 27,
+     "volume": "6542.24",
+     "volume_24h": "1901.68",
      "close_time": "2026-12-07T17:00:00Z"
     },
     {
@@ -186,11 +186,11 @@
      "title": "Youngstown St. wins",
      "kind": "winner",
      "team": "Youngstown St.",
-     "yes_bid": 76,
-     "yes_ask": 79,
-     "last": 78,
-     "volume": "577.66",
-     "volume_24h": "274.41",
+     "yes_bid": 74,
+     "yes_ask": 76,
+     "last": 75,
+     "volume": "999.42",
+     "volume_24h": "438.55",
      "close_time": "2026-12-07T17:00:00Z"
     }
    ]
@@ -209,8 +209,8 @@
      "yes_bid": 27,
      "yes_ask": 28,
      "last": 28,
-     "volume": "8037.09",
-     "volume_24h": "2206.29",
+     "volume": "9761.82",
+     "volume_24h": "1728.13",
      "close_time": "2026-12-07T17:00:00Z"
     },
     {
@@ -218,11 +218,11 @@
      "title": "Toledo wins",
      "kind": "winner",
      "team": "Toledo",
-     "yes_bid": 72,
-     "yes_ask": 73,
-     "last": 73,
-     "volume": "1198.29",
-     "volume_24h": "353.53",
+     "yes_bid": 73,
+     "yes_ask": 74,
+     "last": 74,
+     "volume": "1307.10",
+     "volume_24h": "108.81",
      "close_time": "2026-12-07T17:00:00Z"
     }
    ]
@@ -238,11 +238,11 @@
      "title": "Mercer wins",
      "kind": "winner",
      "team": "Mercer",
-     "yes_bid": 27,
-     "yes_ask": 28,
-     "last": 28,
-     "volume": "25698.14",
-     "volume_24h": "24327.86",
+     "yes_bid": 29,
+     "yes_ask": 31,
+     "last": 31,
+     "volume": "35492.37",
+     "volume_24h": "9849.88",
      "close_time": "2026-12-07T17:00:00Z"
     },
     {
@@ -250,11 +250,11 @@
      "title": "North Dakota wins",
      "kind": "winner",
      "team": "North Dakota",
-     "yes_bid": 72,
-     "yes_ask": 74,
-     "last": 74,
-     "volume": "3325.15",
-     "volume_24h": "803.40",
+     "yes_bid": 69,
+     "yes_ask": 71,
+     "last": 68,
+     "volume": "3631.57",
+     "volume_24h": "306.42",
      "close_time": "2026-12-07T17:00:00Z"
     }
    ]
@@ -273,8 +273,8 @@
      "yes_bid": 59,
      "yes_ask": 60,
      "last": 60,
-     "volume": "89359.92",
-     "volume_24h": "26807.93",
+     "volume": "113368.22",
+     "volume_24h": "24110.26",
      "close_time": "2026-12-07T17:00:00Z"
     },
     {
@@ -282,11 +282,11 @@
      "title": "Wake Forest wins",
      "kind": "winner",
      "team": "Wake Forest",
-     "yes_bid": 40,
-     "yes_ask": 41,
-     "last": 41,
-     "volume": "75811.36",
-     "volume_24h": "31346.76",
+     "yes_bid": 41,
+     "yes_ask": 42,
+     "last": 42,
+     "volume": "95756.64",
+     "volume_24h": "17604.77",
      "close_time": "2026-12-07T17:00:00Z"
     }
    ]
@@ -303,10 +303,10 @@
      "kind": "winner",
      "team": "Alabama A&M",
      "yes_bid": 47,
-     "yes_ask": 49,
-     "last": 50,
-     "volume": "2047.47",
-     "volume_24h": "491.80",
+     "yes_ask": 48,
+     "last": 49,
+     "volume": "2239.76",
+     "volume_24h": "192.29",
      "close_time": "2026-12-07T19:00:00Z"
     },
     {
@@ -314,11 +314,11 @@
      "title": "Prairie View A&M wins",
      "kind": "winner",
      "team": "Prairie View A&M",
-     "yes_bid": 50,
-     "yes_ask": 52,
-     "last": 53,
-     "volume": "794.11",
-     "volume_24h": "100.99",
+     "yes_bid": 51,
+     "yes_ask": 54,
+     "last": 54,
+     "volume": "1279.00",
+     "volume_24h": "484.89",
      "close_time": "2026-12-07T19:00:00Z"
     }
    ]
@@ -334,11 +334,11 @@
      "title": "Lehigh wins",
      "kind": "winner",
      "team": "Lehigh",
-     "yes_bid": 15,
-     "yes_ask": 16,
-     "last": 17,
-     "volume": "7963.01",
-     "volume_24h": "6015.53",
+     "yes_bid": 17,
+     "yes_ask": 18,
+     "last": 18,
+     "volume": "12788.21",
+     "volume_24h": "4937.49",
      "close_time": "2026-12-07T19:00:00Z"
     },
     {
@@ -346,11 +346,11 @@
      "title": "Stephen F. Austin wins",
      "kind": "winner",
      "team": "Stephen F. Austin",
-     "yes_bid": 85,
-     "yes_ask": 86,
-     "last": 85,
-     "volume": "235.74",
-     "volume_24h": "48.00",
+     "yes_bid": 82,
+     "yes_ask": 85,
+     "last": 84,
+     "volume": "435.19",
+     "volume_24h": "199.45",
      "close_time": "2026-12-07T19:00:00Z"
     }
    ]
@@ -367,10 +367,10 @@
      "kind": "winner",
      "team": "Austin Peay",
      "yes_bid": 50,
-     "yes_ask": 53,
-     "last": 53,
-     "volume": "644.26",
-     "volume_24h": "31.50",
+     "yes_ask": 52,
+     "last": 48,
+     "volume": "784.13",
+     "volume_24h": "139.87",
      "close_time": "2026-12-07T19:00:00Z"
     },
     {
@@ -379,10 +379,10 @@
      "kind": "winner",
      "team": "Lamar",
      "yes_bid": 47,
-     "yes_ask": 49,
-     "last": 50,
-     "volume": "409.16",
-     "volume_24h": "165.18",
+     "yes_ask": 51,
+     "last": 51,
+     "volume": "634.33",
+     "volume_24h": "225.17",
      "close_time": "2026-12-07T19:00:00Z"
     }
    ]
@@ -401,8 +401,8 @@
      "yes_bid": 13,
      "yes_ask": 14,
      "last": 14,
-     "volume": "12596.57",
-     "volume_24h": "7073.92",
+     "volume": "16407.48",
+     "volume_24h": "3810.91",
      "close_time": "2026-12-07T20:00:00Z"
     },
     {
@@ -410,11 +410,11 @@
      "title": "Montana St. wins",
      "kind": "winner",
      "team": "Montana St.",
-     "yes_bid": 87,
+     "yes_bid": 86,
      "yes_ask": 88,
      "last": 88,
-     "volume": "1958.44",
-     "volume_24h": "752.04",
+     "volume": "2756.26",
+     "volume_24h": "797.82",
      "close_time": "2026-12-07T20:00:00Z"
     }
    ]
@@ -430,11 +430,11 @@
      "title": "South Dakota St. wins",
      "kind": "winner",
      "team": "South Dakota St.",
-     "yes_bid": 87,
-     "yes_ask": 89,
-     "last": 88,
-     "volume": "1581.95",
-     "volume_24h": "633.58",
+     "yes_bid": 89,
+     "yes_ask": 90,
+     "last": 89,
+     "volume": "2162.86",
+     "volume_24h": "568.79",
      "close_time": "2026-12-07T20:00:00Z"
     },
     {
@@ -445,8 +445,8 @@
      "yes_bid": 11,
      "yes_ask": 12,
      "last": 12,
-     "volume": "14186.30",
-     "volume_24h": "9108.07",
+     "volume": "19463.24",
+     "volume_24h": "5300.48",
      "close_time": "2026-12-07T20:00:00Z"
     }
    ]
@@ -463,10 +463,10 @@
      "kind": "winner",
      "team": "Montana",
      "yes_bid": 32,
-     "yes_ask": 34,
-     "last": 34,
-     "volume": "3313.81",
-     "volume_24h": "1760.15",
+     "yes_ask": 33,
+     "last": 33,
+     "volume": "4479.95",
+     "volume_24h": "1166.14",
      "close_time": "2026-12-07T21:00:00Z"
     },
     {
@@ -474,11 +474,11 @@
      "title": "Tarleton St. wins",
      "kind": "winner",
      "team": "Tarleton St.",
-     "yes_bid": 65,
-     "yes_ask": 68,
-     "last": 68,
-     "volume": "1338.33",
-     "volume_24h": "656.89",
+     "yes_bid": 66,
+     "yes_ask": 69,
+     "last": 69,
+     "volume": "1802.73",
+     "volume_24h": "464.40",
      "close_time": "2026-12-07T21:00:00Z"
     }
    ]
@@ -494,11 +494,11 @@
      "title": "Georgia wins",
      "kind": "winner",
      "team": "Georgia",
-     "yes_bid": 75,
-     "yes_ask": 76,
-     "last": 76,
-     "volume": "214106.73",
-     "volume_24h": "44116.02",
+     "yes_bid": 74,
+     "yes_ask": 75,
+     "last": 75,
+     "volume": "278296.15",
+     "volume_24h": "64253.19",
      "close_time": "2026-12-07T21:00:00Z"
     },
     {
@@ -506,11 +506,11 @@
      "title": "Texas wins",
      "kind": "winner",
      "team": "Texas",
-     "yes_bid": 24,
-     "yes_ask": 25,
-     "last": 25,
-     "volume": "448573.91",
-     "volume_24h": "175507.21",
+     "yes_bid": 25,
+     "yes_ask": 27,
+     "last": 27,
+     "volume": "632568.52",
+     "volume_24h": "183778.80",
      "close_time": "2026-12-07T21:00:00Z"
     }
    ]
@@ -526,11 +526,11 @@
      "title": "Indiana wins",
      "kind": "winner",
      "team": "Indiana",
-     "yes_bid": 83,
-     "yes_ask": 84,
-     "last": 84,
-     "volume": "50253.71",
-     "volume_24h": "25024.05",
+     "yes_bid": 84,
+     "yes_ask": 85,
+     "last": 85,
+     "volume": "70762.14",
+     "volume_24h": "20446.02",
      "close_time": "2026-12-08T01:00:00Z"
     },
     {
@@ -541,8 +541,8 @@
      "yes_bid": 16,
      "yes_ask": 17,
      "last": 17,
-     "volume": "149915.30",
-     "volume_24h": "67087.03",
+     "volume": "221422.90",
+     "volume_24h": "71087.85",
      "close_time": "2026-12-08T01:00:00Z"
     }
    ]
@@ -558,11 +558,11 @@
      "title": "North Texas wins",
      "kind": "winner",
      "team": "North Texas",
-     "yes_bid": 27,
-     "yes_ask": 28,
-     "last": 28,
-     "volume": "2169.91",
-     "volume_24h": "1156.19",
+     "yes_bid": 29,
+     "yes_ask": 30,
+     "last": 30,
+     "volume": "3941.78",
+     "volume_24h": "1775.27",
      "close_time": "2026-12-08T01:00:00Z"
     },
     {
@@ -570,11 +570,11 @@
      "title": "UTSA wins",
      "kind": "winner",
      "team": "UTSA",
-     "yes_bid": 71,
-     "yes_ask": 72,
-     "last": 72,
-     "volume": "6506.35",
-     "volume_24h": "746.00",
+     "yes_bid": 70,
+     "yes_ask": 71,
+     "last": 71,
+     "volume": "8043.12",
+     "volume_24h": "1538.13",
      "close_time": "2026-12-08T01:00:00Z"
     }
    ]
@@ -591,10 +591,10 @@
      "kind": "winner",
      "team": "Northern Arizona",
      "yes_bid": 25,
-     "yes_ask": 27,
-     "last": 28,
-     "volume": "1729.42",
-     "volume_24h": "1406.55",
+     "yes_ask": 28,
+     "last": 29,
+     "volume": "2608.91",
+     "volume_24h": "879.49",
      "close_time": "2026-12-08T03:00:00Z"
     },
     {
@@ -602,11 +602,11 @@
      "title": "South Dakota wins",
      "kind": "winner",
      "team": "South Dakota",
-     "yes_bid": 73,
-     "yes_ask": 75,
+     "yes_bid": 72,
+     "yes_ask": 74,
      "last": 75,
-     "volume": "473.79",
-     "volume_24h": "150.11",
+     "volume": "573.48",
+     "volume_24h": "101.00",
      "close_time": "2026-12-08T03:00:00Z"
     }
    ]
@@ -622,11 +622,11 @@
      "title": "Army wins",
      "kind": "winner",
      "team": "Army",
-     "yes_bid": 52,
+     "yes_bid": 51,
      "yes_ask": 53,
      "last": 53,
-     "volume": "3176.15",
-     "volume_24h": "1154.76",
+     "volume": "4270.65",
+     "volume_24h": "1094.50",
      "close_time": "2026-12-14T20:00:00Z"
     },
     {
@@ -637,77 +637,77 @@
      "yes_bid": 47,
      "yes_ask": 49,
      "last": 49,
-     "volume": "1608.51",
-     "volume_24h": "809.98",
+     "volume": "2139.42",
+     "volume_24h": "530.91",
      "close_time": "2026-12-14T20:00:00Z"
     }
    ]
   }
  ],
- "prev_at": "2026-11-30T18:50:22Z",
+ "prev_at": "2026-12-01T18:50:29Z",
  "moves": [
+  {
+   "event_ticker": "KXNCAAFGAME-26DEC05TNTCYSU",
+   "team": "Tennessee Tech",
+   "delta": 2,
+   "prev": 24,
+   "now": 26
+  },
+  {
+   "event_ticker": "KXNCAAFGAME-26DEC05TNTCYSU",
+   "team": "Youngstown St.",
+   "delta": -3,
+   "prev": 78,
+   "now": 75
+  },
   {
    "event_ticker": "KXNCAAFGAME-26DEC05UNDMER",
    "team": "Mercer",
-   "delta": 3,
-   "prev": 25,
-   "now": 28
+   "delta": 2,
+   "prev": 28,
+   "now": 30
+  },
+  {
+   "event_ticker": "KXNCAAFGAME-26DEC05UNDMER",
+   "team": "North Dakota",
+   "delta": -3,
+   "prev": 73,
+   "now": 70
+  },
+  {
+   "event_ticker": "KXNCAAFGAME-26DEC05AAMUPV",
+   "team": "Prairie View A&M",
+   "delta": 2,
+   "prev": 51,
+   "now": 53
   },
   {
    "event_ticker": "KXNCAAFGAME-26DEC05LEHSFA",
    "team": "Lehigh",
-   "delta": -3,
-   "prev": 19,
-   "now": 16
+   "delta": 2,
+   "prev": 16,
+   "now": 18
   },
   {
    "event_ticker": "KXNCAAFGAME-26DEC05LEHSFA",
    "team": "Stephen F. Austin",
-   "delta": 4,
-   "prev": 82,
-   "now": 86
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26DEC05PEAYLAM",
-   "team": "Austin Peay",
-   "delta": 3,
-   "prev": 49,
-   "now": 52
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26DEC05PEAYLAM",
-   "team": "Lamar",
    "delta": -2,
-   "prev": 50,
-   "now": 48
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26DEC05HARVMTST",
-   "team": "Montana St.",
-   "delta": 2,
    "prev": 86,
-   "now": 88
+   "now": 84
   },
   {
-   "event_ticker": "KXNCAAFGAME-26DEC05MONTTARL",
-   "team": "Tarleton St.",
-   "delta": -2,
-   "prev": 69,
-   "now": 67
+   "event_ticker": "KXNCAAFGAME-26DEC05WEBSDST",
+   "team": "South Dakota St.",
+   "delta": 2,
+   "prev": 88,
+   "now": 90
   },
   {
-   "event_ticker": "KXNCAAFGAME-26DEC05NAUSDAK",
-   "team": "Northern Arizona",
-   "delta": -3,
-   "prev": 29,
-   "now": 26
-  },
-  {
-   "event_ticker": "KXNCAAFGAME-26DEC05NAUSDAK",
-   "team": "South Dakota",
-   "delta": 3,
-   "prev": 71,
-   "now": 74
+   "event_ticker": "KXNCAAFGAME-26DEC05UNTUTSA",
+   "team": "North Texas",
+   "delta": 2,
+   "prev": 28,
+   "now": 30
   }
  ],
  "new_games": []

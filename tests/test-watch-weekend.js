@@ -2888,8 +2888,8 @@ ok(nflTickers.indexOf("KXNFLGAME-26NOV30CARTB") === -1 &&
    nflTickers.indexOf("KXNFLGAME-26DEC07DALSEA") >= 0 &&
    nflTickers.indexOf("KXNFLGAME-26DEC10MINNE") >= 0 &&
    nflTickers.indexOf("KXNFLGAME-26DEC14PITJAC") >= 0 &&
-   nfl.games.length === 29 && nfl.new_games.length === 15,
-   "kalshi-nfl.json settles Monday night's Week 13 closer (Carolina at Tampa Bay gone — Carolina won 38-20, Final), heads the board with Week 14's opener (Kansas City at the Los Angeles Rams, Dec 3) through its Monday night closer (Dallas at Seattle, Dec 7) and adds Week 15's first 15 games (Minnesota at New England, Dec 10 through Pittsburgh at Jacksonville, Dec 14) — 29 games, 15 new");
+   nfl.games.length === 29 && nflTickers.indexOf("KXNFLGAME-26DEC10MINNE") >= 0,
+   "kalshi-nfl.json settles Monday night's Week 13 closer (Carolina at Tampa Bay gone — Carolina won 38-20, Final), heads the board with Week 14's opener (Kansas City at the Los Angeles Rams, Dec 3) through its Monday night closer (Dallas at Seattle, Dec 7) and adds Week 15's first 15 games (Minnesota at New England, Dec 10 through Pittsburgh at Jacksonville, Dec 14) — 29 games, 15 new (the 15-new diff this pin asserted was the Dec 1 snapshot's; the Dec 2 refresh carries 0 new and is pinned in the Dec 2 block below)");
 ok(ncaafTickers[0] === "KXNCAAFGAME-26DEC04JVSTLIB" &&
    ncaafTickers.indexOf("KXNCAAFGAME-26DEC05TEXUGA") >= 0 &&
    ncaafTickers.indexOf("KXNCAAFGAME-26DEC05INDUCLA") >= 0 &&
@@ -2913,6 +2913,29 @@ ok(band.indexOf("Week 13 concludes tonight") === -1 &&
    band.indexOf("Kalshi Week 13 prices") === -1 &&
    band.indexOf("San Francisco stormed back from 17–3 down at halftime to beat Seattle 20–17") === -1,
    "spotlight no longer frames the settled Monday night closer as tonight's fixture, drops the Week 13 prices link and no longer carries the Nov 30 49ers headline (the 49ers result itself stays in the body, pinned in the Nov 30 block above)");
+
+/* The Dec 2 snapshot (fetched 18:49Z NFL / 18:49Z MLB /
+   18:50Z NCAAF) settles nothing — no games were played
+   Dec 1-2 — and adds nothing: the NFL board is unchanged
+   at 29 games (30 moves as Week 14 prices sharpen ahead
+   of Thursday night's opener), the NCAAF board is
+   unchanged at 20 games (9 moves, championship week
+   still heading it) and MLB stays at 0 games. History:
+   2,448 tickers, max 41 points, 37,302 total points
+   (37,204 + 58 NFL + 0 MLB + 40 NCAAF = exactly one
+   append per priced market, verified against the
+   pre-fetch backup; per-ticker delta distribution 0/1
+   only, no new tickers). The band stays in its Dec 1-Dec
+   7 window: Week 14 opens tomorrow night, Dec 3. */
+ok(nflTickers[0] === "KXNFLGAME-26DEC03KCLAR" &&
+   nfl.games.length === 29 && nfl.new_games.length === 0 && nfl.moves.length === 30,
+   "kalshi-nfl.json refreshes in place on the quiet Dec 2: no game settled or added, Week 14's opener (Kansas City at the Los Angeles Rams, Dec 3) still heads the 29-game board — 30 moves");
+ok(ncaafTickers[0] === "KXNCAAFGAME-26DEC04JVSTLIB" &&
+   ncaaf.games.length === 20 && ncaaf.new_games.length === 0 && ncaaf.moves.length === 9,
+   "kalshi-ncaaf.json refreshes in place on Dec 2: championship week (Jacksonville St. vs Liberty, Dec 4) still heads the unchanged 20-game board — 9 moves");
+ok(band.indexOf("Week 14 opens Thursday night, Dec 3, with Kansas City at the Los Angeles Rams heading the Kalshi NFL board") >= 0 &&
+   band.indexOf("five conference title games on Friday, Dec 4 (Jacksonville State vs Liberty") >= 0,
+   "spotlight still frames the Dec 1-Dec 7 window's next slates on Dec 2: Week 14 opens Thursday night, Dec 3 (Kansas City at the Los Angeles Rams) and championship week opens Friday, Dec 4 (Jacksonville State vs Liberty)");
 
 ["UUoLrcjPV5PbUrUyXq5mjc_A", "UUiio0ydw439X13KyZgMIcHw", "UUvQrivswRDGK0lZ_AcUHp8g"].forEach(function(id){
   ok(band.indexOf("list=" + id) >= 0, "spotlight links the real playlist " + id);
